@@ -11,6 +11,7 @@ const priorities: Record<RouteKey, number> = {
   solve: 0.9,
   assessment: 0.9,
   enterprise: 0.8,
+  modernization: 0.8,
   aiValue: 0.8,
   cases: 0.7,
   caseComex: 0.6,

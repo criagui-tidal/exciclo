@@ -4,58 +4,67 @@ export const pages = {
   // ────────────────────────────────────────────────────────── What We Solve
   solve: {
     meta: {
-      title: "What We Solve · Operations, technology and AI",
+      title: "Services · Assessment, modernization and AI agents",
       description:
-        "Three business problems and one way of solving them: optimize operations, simplify technology and turn AI into measurable value. Each one fits a 4-week cycle at a fixed price.",
+        "Three service lines: Technology & AI Assessment (diagnosis, architecture and roadmap), Modernization & Integration (integrations, cloud, data and automation) and AI & Agentic Solutions (agents, RAG, guardrails and deployment).",
     },
     hero: {
-      eyebrow: "What we solve",
-      titleLead: "Three problems.",
-      titleAccent: "One way of solving them.",
+      eyebrow: "Services",
+      titleLead: "Three service lines.",
+      titleAccent: "One architectural standard.",
       paragraphs: [
-        "We don't start with the technology. We start with the problem: where capacity is lost, where cost accumulates and where technology stopped returning what was invested in it.",
+        "Assess, modernize and put AI to work. You can start with any of the three, but they all begin the same way: understanding the business problem before choosing the technology.",
       ],
       ctaPrimary: "Book a conversation",
-      ctaSecondary: "How the Cycle works",
+      ctaSecondary: "How we work",
     },
     pillars: {
       outcomeLabel: "Outcome",
-      signalsLabel: "Signs this is you",
+      signalsLabel: "Signs you need it",
+      linkLabel: "See the service",
       items: [
         {
           index: "01",
           color: "#1AA0AB",
-          title: "Optimize operations",
-          body: "We identify processes consuming too much time, money or capacity and redesign how they should work.",
-          outcome: "More capacity, less manual work and more efficient operations.",
+          title: "Technology & AI Assessment",
+          subtitle: "Diagnosis, opportunities, architecture and roadmap",
+          body: "We assess your technology, processes and data to find where value is lost, what is worth modernizing and where AI can produce a measurable result.",
+          outcome:
+            "A value map, a target architecture and a prioritized roadmap to decide with data.",
+          routeKey: "assessment" as const,
           signals: [
-            "Headcount grows at the same rate as volume",
-            "Tasks repeated between systems that don't talk to each other",
-            "Information someone consolidates by hand every week",
+            "Technology investment decisions made without the full picture",
+            "Vendors and licenses nobody has reviewed in years",
+            "Leadership asks for an AI strategy and nobody knows where to start",
           ],
         },
         {
           index: "02",
           color: "#58BD8C",
-          title: "Simplify technology",
-          body: "We identify complexity, duplication, unnecessary integrations and modernization opportunities.",
+          title: "Modernization & Integration",
+          subtitle: "Modernization, integrations, cloud, data and automation",
+          body: "We modernize platforms and integrations, move to the cloud what makes sense to move, organize the data and automate the work that is passed from hand to hand today.",
           outcome:
-            "Less friction, better architecture and greater control over technology investment.",
+            "Simpler technology, cheaper to run and ready to grow and to support AI.",
+          routeKey: "modernization" as const,
           signals: [
-            "Vendors and licenses nobody has reviewed in years",
             "Integrations only one person understands",
             "Simple changes that take weeks to ship",
+            "Information someone consolidates by hand every week",
           ],
         },
         {
           index: "03",
           color: "#FBBD0C",
-          title: "Turn AI into value",
-          body: "We identify where AI can create meaningful impact and build the first use cases with clear metrics.",
-          outcome: "AI solutions connected to the business, not isolated pilots.",
+          title: "AI & Agentic Solutions",
+          subtitle: "Processes, agents, RAG, integrations, guardrails and deployment",
+          body: "We identify the processes where an agent adds value, design it, connect it to your systems and internal knowledge, and deploy it with rules and human oversight.",
+          outcome:
+            "AI agents working in production, with clear metrics. Not isolated pilots.",
+          routeKey: "aiValue" as const,
           signals: [
-            "Pilots that never reached production",
-            "Tools bought without a business case behind them",
+            "AI pilots that never reached production",
+            "Teams answering the same questions every day",
             "Nobody can say how much value AI has created so far",
           ],
         },
@@ -64,13 +73,13 @@ export const pages = {
     catalog: {
       eyebrow: "Concretely",
       title: "What fits into a 4-week cycle.",
-      lead: "The pillars explain the level we work at. This is the concrete list of problems we see most often, and what we solve them with. If yours resembles one of them, we've solved it before.",
+      lead: "The service lines explain the level we work at. This is the concrete list of problems we see most often, and what we solve them with. If yours resembles one of them, we've solved it before.",
       problemLabel: "The problem",
       solutionLabel: "In one cycle",
       featuredEyebrow: "Where our experience makes the most difference",
       closingTitle: "Your problem isn't on the list?",
       closingBody:
-        "It almost always resembles one. Week 1 of the cycle exists precisely for that: we diagnose your operation and tell you with data what can be solved, before building anything.",
+        "It almost always resembles one. And if it doesn't, that's what the Assessment is for: we diagnose your technology and tell you with data what can be solved, before building anything.",
     },
   },
 
@@ -82,19 +91,20 @@ export const pages = {
         "Architecture, integrations, vendors and cost: what accumulates when nobody reviews the whole picture.",
     },
     meta: {
-      title: "Technology & AI Value Assessment",
+      title: "Technology & AI Assessment · Diagnosis, architecture and roadmap",
       description:
-        "An executive assessment for businesses that need to understand where to invest, where to optimize and where to simplify before adding more technology. Includes a value map and a prioritized 12-24 month roadmap.",
+        "An executive technology and AI diagnosis: where to invest, what to modernize and where to apply AI and agents. Includes a value map, a target architecture and a prioritized 12-24 month roadmap.",
     },
     hero: {
-      eyebrow: "Executive assessment",
-      titleLead: "How much value is your technology",
-      titleAccent: "really creating?",
+      eyebrow: "Technology & AI Assessment",
+      titleLead: "How much value is your technology creating,",
+      titleAccent: "and where could AI create more?",
       paragraphs: [
-        "An assessment for businesses that need to understand where to invest, where to optimize and where to simplify before adding more technology.",
+        "A diagnosis for businesses that need to decide where to invest, what to modernize and where to apply AI before adding more tools to their stack.",
+        "It ends with a target architecture and a prioritized roadmap, not a list of good intentions.",
       ],
-      note: "For CIOs, CTOs, CFOs and COOs",
-      ctaPrimary: "Request an assessment",
+      note: "For CEOs, CIOs, CTOs, CFOs and COOs",
+      ctaPrimary: "Request an Assessment",
       ctaSecondary: "Talk to Exciclo first",
     },
     dimensions: {
@@ -144,49 +154,50 @@ export const pages = {
         "where value is being lost",
         "what should be optimized",
         "what should be modernized",
-        "where AI makes business sense",
+        "where AI and agents make business sense",
+        "what the target architecture looks like",
         "which initiatives should come first",
       ],
       closing:
         "Plus a prioritized 12-24 month roadmap, with the investment decision each initiative calls for.",
     },
     next: {
-      title: "The assessment doesn't end in a report.",
-      body: "When one of the identified opportunities is worth solving, it goes straight into a 4-week Exciclo Cycle and comes out working.",
-      cta: "See the Cycle",
+      title: "The Assessment doesn't end in a report.",
+      body: "Every roadmap initiative worth solving goes straight into a Modernization or AI & Agentic Solutions cycle, and comes out working.",
+      cta: "How we work",
     },
   },
 
   // ───────────────────────────────────────────────────────────────AI Value
   aiValue: {
     meta: {
-      title: "AI Value · Where artificial intelligence changes the business",
+      title: "AI & Agentic Solutions · AI agents in production",
       description:
-        "AI is moving from experiments into operations. We identify where the combination of AI, data, processes and technology produces a measurable result, and we build the first use case.",
+        "We identify the processes where AI adds value, then design, integrate and deploy agents with RAG over your internal knowledge, connections to your systems, guardrails and human oversight.",
     },
     hero: {
-      eyebrow: "AI value",
+      eyebrow: "AI & Agentic Solutions",
       titleLead: "The question isn't what AI can do.",
-      titleAccent: "It's where it can change your business.",
+      titleAccent: "It's what work an agent can do in your business.",
       paragraphs: [
-        "AI is moving from experiments into being part of operations. But implementing a tool doesn't guarantee creating value.",
-        "Exciclo identifies opportunities where the combination of AI, data, processes and technology can produce a measurable result.",
+        "AI is moving from experiments into operations. But a pilot that works in a demo is not an agent that works in production.",
+        "Exciclo identifies the right processes, designs the agents, connects them to your systems and data, and deploys them with clear rules on what they can and cannot do.",
       ],
-      ctaPrimary: "Assess an opportunity",
-      ctaSecondary: "See the Value Assessment",
+      ctaPrimary: "Assess a process",
+      ctaSecondary: "See the Assessment",
     },
     columns: {
-      eyebrow: "How we work with AI",
-      title: "Identify. Build. Measure.",
+      eyebrow: "How we take AI into production",
+      title: "Identify. Build. Operate.",
       items: [
         {
           title: "We identify",
           color: "#1AA0AB",
           items: [
             "Candidate processes",
-            "Available data",
-            "Automation opportunities",
+            "Available data and knowledge",
             "Agent use cases",
+            "The right level of autonomy",
             "Risks and dependencies",
             "Success metrics",
           ],
@@ -195,31 +206,94 @@ export const pages = {
           title: "We build",
           color: "#58BD8C",
           items: [
-            "Prototypes",
-            "MVPs",
-            "Automations",
-            "Agents",
-            "Integrations",
-            "New workflows",
+            "AI agents",
+            "RAG over your documents",
+            "Integrations with your systems (APIs, MCP)",
+            "Guardrails and human oversight",
+            "Quality evaluation",
+            "Deployment in your cloud",
           ],
         },
         {
-          title: "We measure",
+          title: "We operate and measure",
           color: "#FBBD0C",
           items: [
-            "Time",
-            "Cost",
+            "Time saved",
+            "Cost per task",
             "Capacity",
-            "Productivity",
+            "Answer quality",
+            "Traceability",
             "Revenue",
-            "Quality",
           ],
         },
       ],
     },
     statement: {
       lead: "We don't do AI for the sake of AI.",
-      emphasis: "We do it when it solves a problem that matters.",
+      emphasis: "We put it to work where it solves a problem that matters.",
+    },
+  },
+
+  // ──────────────────────────────────────────────────────── Modernization
+  modernization: {
+    meta: {
+      title: "Modernization & Integration · Modernization, cloud and data",
+      description:
+        "We modernize platforms and integrations, move to the cloud what makes sense, organize data and automate processes, without stopping operations. Architecture with enterprise experience.",
+    },
+    hero: {
+      eyebrow: "Modernization & Integration",
+      titleLead: "Technology that moves with the business,",
+      titleAccent: "instead of holding it back.",
+      paragraphs: [
+        "Legacy systems, fragile integrations and scattered data make every change slow and expensive, and leave AI with nothing to work on.",
+        "Exciclo modernizes piece by piece, with a clear target architecture and without stopping operations: every cycle leaves one piece working.",
+      ],
+      ctaPrimary: "Talk about your platform",
+      ctaSecondary: "See the Assessment",
+    },
+    columns: {
+      eyebrow: "What we modernize",
+      title: "Platforms. Integrations. Data.",
+      items: [
+        {
+          title: "Platforms and cloud",
+          color: "#1AA0AB",
+          items: [
+            "Target architecture",
+            "Composable digital commerce",
+            "Cloud migration",
+            "Lower running costs",
+            "Decoupling legacy systems",
+          ],
+        },
+        {
+          title: "Integrations",
+          color: "#58BD8C",
+          items: [
+            "ERP, CRM and ecommerce connected",
+            "APIs and events",
+            "SAP and in-house systems",
+            "Pricing, inventory and orders",
+            "Integration monitoring",
+          ],
+        },
+        {
+          title: "Data and automation",
+          color: "#FBBD0C",
+          items: [
+            "Organized, accessible data",
+            "Automated dashboards",
+            "Workflows across systems",
+            "No more manual data entry",
+            "A foundation ready for AI",
+          ],
+        },
+      ],
+    },
+    statement: {
+      lead: "Modernizing doesn't mean changing everything.",
+      emphasis: "It means changing first what holds the business back most.",
     },
   },
 
@@ -231,7 +305,7 @@ export const pages = {
         "Enterprise experience, without the machinery of a large consultancy.",
     },
     meta: {
-      title: "For Enterprise · Operations, technology and AI at executive level",
+      title: "For Enterprise · Technology and AI at executive level",
       description:
         "The experience you expect from a large consultancy, with the speed a large consultancy can't always offer. Exciclo works directly with CEOs, CFOs, COOs, CIOs and CTOs on concrete problems.",
     },
@@ -240,10 +314,10 @@ export const pages = {
       titleLead: "The experience you expect from a large consultancy.",
       titleAccent: "The speed a large consultancy can't always offer.",
       paragraphs: [
-        "Exciclo works directly with business leaders to solve concrete problems across operations, technology and AI. No intermediate layers and no teams that change along the way.",
+        "Exciclo works directly with business leaders on three fronts: assessing their technology, modernizing it and taking AI into production. No intermediate layers and no teams that change along the way.",
       ],
       ctaPrimary: "Talk to Exciclo",
-      ctaSecondary: "See the Value Assessment",
+      ctaSecondary: "See the Assessment",
     },
     roles: {
       eyebrow: "Depending on where the problem sits",
@@ -276,7 +350,7 @@ export const pages = {
         },
         {
           role: "For AI leaders",
-          body: "Turn AI experiments into measurable operational capabilities.",
+          body: "Turn AI experiments into agents working in production, with metrics and guardrails.",
           color: "#58BD8C",
         },
       ],
@@ -397,7 +471,7 @@ export const pages = {
     meta: {
       title: "Colombia · Enterprise technology for the next stage of growth",
       description:
-        "Colombian businesses are accelerating their adoption of technology, automation and AI. Exciclo helps optimize operations, simplify technology, prioritize investment and turn AI into results.",
+        "Colombian businesses are accelerating their adoption of technology, automation and AI. Exciclo helps them assess their technology, modernize their platforms and put AI agents to work in production.",
     },
     hero: {
       eyebrow: "Colombia",
@@ -408,16 +482,16 @@ export const pages = {
         "The challenge is no longer only to digitize. It is to make the investments already made produce more productivity, capacity and growth.",
       ],
       ctaPrimary: "Talk to Exciclo",
-      ctaSecondary: "See the Value Assessment",
+      ctaSecondary: "See the Assessment",
     },
     help: {
       eyebrow: "Where we help",
       title: "Exciclo helps Colombian businesses to:",
       items: [
-        { title: "Optimize operations", color: "#1AA0AB" },
-        { title: "Simplify technology", color: "#58BD8C" },
-        { title: "Prioritize investment", color: "#FBBD0C" },
-        { title: "Turn AI into results", color: "#102A50" },
+        { title: "Assess their technology and AI", color: "#1AA0AB" },
+        { title: "Prioritize investment with a roadmap", color: "#58BD8C" },
+        { title: "Modernize platforms and integrations", color: "#FBBD0C" },
+        { title: "Put AI agents into production", color: "#102A50" },
       ],
     },
     closing: {

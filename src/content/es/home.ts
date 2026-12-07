@@ -4,22 +4,22 @@
 export const home = {
   meta: {
     title:
-      "Exciclo | Optimización empresarial con tecnología e IA · Ciclos de 4 semanas",
+      "Exciclo | Technology & AI Assessment, modernización y agentes de IA",
     description:
-      "Convertimos complejidad empresarial en capacidad para crecer. Optimizamos operaciones, tecnología e IA para que su empresa reduzca costes y obtenga resultados medibles. 20+ años de experiencia enterprise.",
+      "Diagnosticamos su tecnología, modernizamos lo que frena al negocio y llevamos la IA y los agentes a producción. Arquitectura con criterio enterprise para empresas de Colombia y Latinoamérica. 20+ años de experiencia.",
   },
 
   hero: {
-    eyebrow: "Operaciones · Tecnología · IA",
-    titleLead: "Convierta la complejidad en",
-    titleAccent: "capacidad para crecer.",
+    eyebrow: "Assessment · Modernización · IA y agentes",
+    titleLead: "Arquitectura y criterio enterprise para",
+    titleAccent: "llevar su tecnología y su IA a producción.",
     paragraphs: [
-      "Su empresa no necesita más tecnología por sí misma. Necesita que la tecnología, las operaciones y la IA trabajen juntas para generar resultados.",
-      "Exciclo identifica dónde se está perdiendo valor y convierte las oportunidades prioritarias en soluciones funcionando.",
+      "Primero entendemos dónde está su tecnología y dónde puede crear valor la IA. Después modernizamos lo que frena al negocio y ponemos agentes a trabajar en procesos reales.",
+      "Sin informes que se quedan en un cajón: cada etapa termina en una decisión clara o en algo funcionando.",
     ],
-    note: "20+ años de experiencia empresarial · Ciclos de 4 semanas · Precio fijo",
+    note: "20+ años de experiencia enterprise · Ciclos de 4 semanas · Alcance cerrado",
     ctaPrimary: "Agendar una conversación",
-    ctaSecondary: "Cómo funciona el Ciclo",
+    ctaSecondary: "Cómo trabajamos",
   },
 
   brands: {
@@ -29,26 +29,26 @@ export const home = {
 
   problem: {
     eyebrow: "El punto de partida",
-    title: "La complejidad crece. El presupuesto también. El valor no siempre.",
+    title: "Más sistemas, más proveedores, más IA. No siempre más valor.",
     paragraphs: [
-      "Las empresas han acumulado sistemas, proveedores, procesos, integraciones y nuevas herramientas de IA durante años.",
-      "El resultado puede ser una operación más difícil de gestionar, tecnología más costosa y equipos que dedican demasiado tiempo a mantener lo existente.",
-      "Exciclo ayuda a encontrar dónde está esa fricción y qué hacer con ella.",
+      "Las empresas han acumulado sistemas, integraciones, proveedores y, ahora, herramientas de IA. Cada decisión tenía sentido por separado.",
+      "El resultado suele ser una tecnología cara de mantener, difícil de cambiar y pilotos de IA que nunca llegan a la operación.",
+      "Exciclo ordena ese punto de partida y lo convierte en un plan que se puede ejecutar.",
     ],
     cards: [
       {
-        title: "Operaciones",
-        body: "Procesos manuales, lentos o costosos que limitan la capacidad del equipo.",
+        title: "Sin un mapa claro",
+        body: "Nadie tiene una visión completa de la arquitectura, los costes y dónde invertir primero.",
         color: "#1AA0AB",
       },
       {
-        title: "Tecnología",
-        body: "Sistemas, integraciones, proveedores y costes que se han acumulado con el tiempo.",
+        title: "Tecnología que frena",
+        body: "Sistemas legados, integraciones frágiles y datos dispersos que hacen lento cada cambio.",
         color: "#58BD8C",
       },
       {
-        title: "IA",
-        body: "Oportunidades que parecen prometedoras, pero necesitan un caso de negocio, datos y una forma concreta de medir el resultado.",
+        title: "IA sin camino a producción",
+        body: "Pilotos prometedores sin caso de negocio, sin datos preparados y sin reglas para operar con seguridad.",
         color: "#FBBD0C",
       },
     ],
@@ -56,53 +56,61 @@ export const home = {
   },
 
   pillars: {
-    eyebrow: "Qué resolvemos",
-    title: "Tres problemas. Una forma de resolverlos.",
+    eyebrow: "Servicios",
+    title: "Tres líneas de servicio. Un mismo criterio de arquitectura.",
     outcomeLabel: "Resultado",
     items: [
       {
         index: "01",
         color: "#1AA0AB",
-        title: "Optimizar operaciones",
-        body: "Encontramos procesos que consumen demasiado tiempo, dinero o capacidad y rediseñamos cómo deberían funcionar.",
+        title: "Technology & AI Assessment",
+        subtitle: "Diagnóstico, oportunidades, arquitectura y roadmap",
+        body: "Evaluamos su tecnología, sus procesos y sus datos para saber dónde se pierde valor, qué conviene modernizar y dónde la IA puede producir un resultado medible.",
         outcome:
-          "Más capacidad, menos trabajo manual y operaciones más eficientes.",
+          "Un mapa de valor, una arquitectura objetivo y un roadmap priorizado para decidir con datos.",
+        routeKey: "assessment" as const,
       },
       {
         index: "02",
         color: "#58BD8C",
-        title: "Simplificar tecnología",
-        body: "Identificamos complejidad, duplicación, integraciones innecesarias y oportunidades de modernización.",
+        title: "Modernization & Integration",
+        subtitle: "Modernización, integraciones, cloud, datos y automatización",
+        body: "Modernizamos plataformas e integraciones, movemos a cloud lo que tiene sentido mover, ordenamos los datos y automatizamos el trabajo que hoy pasa de mano en mano.",
         outcome:
-          "Menos fricción, mejor arquitectura y mayor control sobre la inversión tecnológica.",
+          "Una tecnología más simple, más barata de operar y preparada para crecer y para la IA.",
+        routeKey: "modernization" as const,
       },
       {
         index: "03",
         color: "#FBBD0C",
-        title: "Convertir IA en valor",
-        body: "Identificamos dónde la IA puede producir un impacto real y construimos los primeros casos de uso con métricas claras.",
-        outcome: "Soluciones de IA conectadas al negocio, no pilotos aislados.",
+        title: "AI & Agentic Solutions",
+        subtitle: "Procesos, agentes, RAG, integraciones, guardrails y despliegue",
+        body: "Identificamos los procesos donde un agente aporta valor, lo diseñamos, lo conectamos a sus sistemas y a su conocimiento interno, y lo desplegamos con reglas y supervisión humana.",
+        outcome:
+          "Agentes de IA trabajando en producción, con métricas claras. No pilotos aislados.",
+        routeKey: "aiValue" as const,
       },
     ],
-    cta: "Ver los problemas que resolvemos",
+    linkLabel: "Ver el servicio",
+    cta: "Ver todos los servicios",
   },
 
   differentiator: {
     title: "Experiencia enterprise. Sin la maquinaria de una gran consultora.",
-    lead: "Durante más de 20 años hemos trabajado en transformaciones tecnológicas para marcas y organizaciones globales. Exciclo pone esa experiencia directamente a disposición de su empresa.",
+    lead: "Durante más de 20 años hemos diseñado arquitecturas y liderado transformaciones tecnológicas para marcas y organizaciones globales. Exciclo pone esa experiencia directamente a disposición de su empresa.",
     points: [
       "Sin equipos junior para preparar el diagnóstico.",
       "Sin meses de propuestas antes de empezar.",
       "Sin contratos abiertos desde el primer día.",
     ],
     closing: "Un problema. Un ciclo. Un resultado.",
-    cta: "Conocer el Ciclo",
+    cta: "Cómo trabajamos",
   },
 
   cycle: {
-    eyebrow: "El Ciclo Exciclo",
+    eyebrow: "Cómo trabajamos",
     title: "Entender. Priorizar. Resolver.",
-    lead: "4 semanas para convertir una oportunidad empresarial en una solución funcionando.",
+    lead: "Las tres líneas avanzan en ciclos de 4 semanas. Cada ciclo termina en una decisión tomada o en una solución funcionando.",
     cards: [
       {
         index: "01",
@@ -110,7 +118,7 @@ export const home = {
         week: "SEMANA 1",
         title: "Entender",
         description:
-          "Analizamos el negocio, la operación, los procesos, los datos y la tecnología involucrada. Identificamos dónde existe mayor oportunidad de impacto.",
+          "Analizamos el negocio, los procesos, los datos y la tecnología involucrada. Identificamos dónde existe mayor oportunidad de impacto.",
         highlight: false,
       },
       {
@@ -119,7 +127,7 @@ export const home = {
         week: "SEMANA 2",
         title: "Priorizar",
         description:
-          "Evaluamos las oportunidades según impacto, inversión, viabilidad y riesgo. Diseñamos la solución y acordamos qué merece ser construido.",
+          "Evaluamos las opciones según impacto, inversión, viabilidad y riesgo. Diseñamos la arquitectura y acordamos qué merece ser construido.",
         highlight: false,
       },
       {
@@ -128,7 +136,7 @@ export const home = {
         week: "SEMANAS 3 Y 4",
         title: "Resolver",
         description:
-          "Construimos e implementamos la primera solución. Su equipo la prueba, recibe capacitación y comienza a utilizarla.",
+          "Construimos e implementamos: una integración, una modernización o un agente. Su equipo lo prueba, recibe capacitación y empieza a utilizarlo.",
         highlight: false,
       },
       {
@@ -137,13 +145,13 @@ export const home = {
         week: "DESPUÉS",
         title: "Exciclo Continuo",
         description:
-          "Un ciclo resuelve una oportunidad. Varios ciclos transforman una operación. Cada mes, la siguiente prioridad.",
+          "Un ciclo resuelve una oportunidad. Varios ciclos ejecutan el roadmap. Cada mes, la siguiente prioridad.",
         highlight: true,
       },
     ],
-    footnoteTitle: "Al final del ciclo",
+    footnoteTitle: "Al final de cada ciclo",
     footnoteBody:
-      "No recibe solamente un informe. Recibe una solución funcionando y una decisión clara sobre el siguiente paso.",
+      "No recibe solamente un informe. Recibe una solución funcionando, o la información para decidir con seguridad el siguiente paso.",
     cta: "Empezar un ciclo",
     // Rótulos del anillo del hero. Son cuatro porque el anillo tiene cuatro
     // cuadrantes: "Resolver" ocupa las semanas 3 y 4.
@@ -162,33 +170,35 @@ export const home = {
 
   deliverable: {
     lead: "No entregamos recomendaciones para que otro las implemente.",
-    emphasis: "Entregamos una primera solución funcionando.",
+    emphasis: "Diseñamos la arquitectura y la dejamos funcionando.",
   },
 
-  pricing: {
-    eyebrow: "Inversión",
-    title: "Un precio claro. Un ciclo definido.",
-    amount: "USD 9.000",
-    per: "por ciclo de 4 semanas",
+  // Sin precio publicado: la sección explica por dónde se empieza y cómo se
+  // contrata. El alcance y la propuesta se cierran en la primera conversación.
+  engagement: {
+    eyebrow: "Punto de partida",
+    title: "Cómo empezamos a trabajar juntos.",
+    entryTitle: "Assessment",
+    entrySubtitle: "Technology & AI Assessment",
     includesLabel: "Incluye",
     includes: [
-      "Diagnóstico de negocio y operación",
-      "Identificación y priorización de oportunidades",
-      "Diseño de la solución",
-      "Primera solución implementada y funcionando",
-      "Capacitación del equipo",
-      "Recomendación de evolución",
+      "Diagnóstico de tecnología, procesos y datos",
+      "Mapa de oportunidades de modernización e IA",
+      "Arquitectura objetivo",
+      "Casos de uso de IA y agentes priorizados",
+      "Roadmap con la inversión de cada iniciativa",
+      "Recomendación del primer ciclo de ejecución",
     ],
-    note: "Sin horas facturables. Sin presupuestos abiertos. Sin sorpresas.",
+    note: "Alcance y propuesta cerrados antes de empezar. Sin horas facturables ni presupuestos abiertos.",
     cta: "Agendar conversación",
-    asideTitle: "Si el problema es más grande",
+    asideTitle: "Si ya sabe qué necesita",
     asideBody:
-      "Se lo decimos con datos en la semana 2. Entregamos funcionando la parte más crítica y usted decide si sigue otro ciclo, con el mismo formato y el mismo precio.",
+      "No hace falta empezar por el Assessment. Si el problema ya está claro, entramos directamente con un ciclo de Modernization o de AI & Agentic Solutions.",
     continuousEyebrow: "Después del primer ciclo",
     continuousTitle: "Exciclo Continuo",
     continuousBody:
-      "Un ciclo resuelve una oportunidad. Varios ciclos transforman una operación. Cada mes, la siguiente prioridad, sin contratos largos y sin comprometer todo el roadmap desde el principio.",
-    continuousPrice: "20% del valor del ciclo, mensual",
+      "Un ciclo resuelve una oportunidad. Varios ciclos ejecutan el roadmap. Cada mes, la siguiente prioridad, sin contratos largos y sin comprometer todo el presupuesto desde el principio.",
+    continuousNote: "Acompañamiento mensual, a la medida del roadmap",
   },
 
   credentials: {
@@ -214,11 +224,11 @@ export const home = {
     title: "¿Es Exciclo para su empresa?",
     lead: "Trabajamos mejor con organizaciones que:",
     items: [
-      "tienen operaciones complejas",
       "tienen una inversión tecnológica significativa",
-      "han acumulado sistemas y proveedores",
-      "están buscando aumentar productividad",
-      "están explorando IA más allá de pilotos",
+      "han acumulado sistemas, integraciones y proveedores",
+      "necesitan modernizar sin detener la operación",
+      "quieren llevar la IA más allá de los pilotos",
+      "tienen procesos donde un agente de IA puede ahorrar horas cada semana",
       "necesitan demostrar retorno de sus inversiones",
       "quieren avanzar sin iniciar una transformación de años",
     ],
@@ -231,8 +241,8 @@ export const home = {
     eyebrow: "Quién está detrás",
     title: "Experiencia construida a escala enterprise.",
     paragraphs: [
-      "Soy Cristian Aguirre Montes, arquitecto y líder de transformación tecnológica con más de 20 años trabajando con organizaciones y marcas globales.",
-      "He liderado equipos, arquitecturas y transformaciones en Europa, Latinoamérica y otros mercados, desde la creación de centros tecnológicos hasta plataformas digitales utilizadas por miles de tiendas.",
+      "Soy Cristian Aguirre Montes, arquitecto de soluciones y líder de ingeniería con más de 20 años trabajando con organizaciones y marcas globales.",
+      "He diseñado arquitecturas y liderado equipos en Europa, Latinoamérica y otros mercados, desde la creación de centros tecnológicos hasta plataformas digitales utilizadas por miles de tiendas. Hoy aplico ese criterio a la IA y a los agentes.",
       "En Exciclo llevo esa experiencia directamente a empresas de la región. Sin capas innecesarias. Sin equipos intercambiables. Directamente con la experiencia que necesita el problema.",
     ],
     imageAlt: "Cristian Aguirre Montes, fundador de Exciclo",
@@ -245,8 +255,8 @@ export const home = {
   },
 
   cta: {
-    title: "¿Dónde está perdiendo valor su empresa?",
-    lead: "Cuéntenos el problema. En 30 minutos determinaremos si existe una oportunidad concreta para trabajar juntos y cuál debería ser el siguiente paso.",
+    title: "¿Por dónde debería empezar su empresa?",
+    lead: "Cuéntenos el problema. En 30 minutos le diremos si conviene empezar por un Assessment o ir directo a un ciclo, y cuál debería ser el siguiente paso.",
     note: "Sin compromiso. Sin propuesta genérica. Hablamos de un problema real.",
   },
 };

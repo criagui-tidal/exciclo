@@ -13,7 +13,7 @@ export default function HeroSection({
   content: Content;
   locale: Locale;
 }) {
-  const { hero, cycle, pricing } = content.home;
+  const { hero, cycle, engagement } = content.home;
 
   return (
     <section className="grid grid-cols-1 items-center gap-12 px-6 py-16 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-[120px] lg:py-0 lg:min-h-[760px]">
@@ -45,18 +45,17 @@ export default function HeroSection({
           </Button>
         </div>
       </div>
-      {/* El precio iba superpuesto sobre el anillo y tapaba el rótulo de la
-          semana 2. Los cuatro rótulos ocupan las cuatro esquinas, así que no
-          hay esquina libre: va debajo, en flujo. */}
+      {/* El punto de entrada va debajo del anillo, en flujo: los cuatro
+          rótulos ocupan las cuatro esquinas y no hay esquina libre. */}
       <div className="flex flex-col items-center gap-6 py-6 lg:py-0">
         <CycleRing
           content={cycle.ring}
           className="w-full max-w-[400px] sm:max-w-[460px] lg:max-w-[500px]"
         />
         <PriceBadge
-          label={pricing.eyebrow}
-          amount={pricing.amount}
-          per={pricing.per}
+          label={engagement.eyebrow}
+          amount={engagement.entryTitle}
+          per={engagement.entrySubtitle}
         />
       </div>
     </section>

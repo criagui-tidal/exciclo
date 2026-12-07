@@ -44,7 +44,7 @@ export function ogAlt(locale: Locale) {
 
 export function renderOgImage(locale: Locale) {
   const content = getContent(locale);
-  const { hero, pricing, cycle } = content.home;
+  const { hero, engagement, cycle } = content.home;
 
   return new ImageResponse(
     (
@@ -129,10 +129,10 @@ export function renderOgImage(locale: Locale) {
               }}
             >
               <span style={{ fontWeight: 600, color: "#0B2036" }}>
-                {pricing.amount}
+                {engagement.eyebrow}
               </span>
               <span style={{ color: "#E4E0E0" }}>·</span>
-              <span>{pricing.per}</span>
+              <span>{engagement.entrySubtitle}</span>
             </div>
           </div>
 

@@ -23,6 +23,7 @@ export const routes = {
   home: { es: "/", en: "/en" },
   solve: { es: "/servicios", en: "/en/what-we-solve" },
   assessment: { es: "/evaluacion", en: "/en/assessment" },
+  modernization: { es: "/modernizacion", en: "/en/modernization" },
   aiValue: { es: "/ia-y-valor", en: "/en/ai-value" },
   enterprise: { es: "/empresas", en: "/en/enterprise" },
   cases: { es: "/casos", en: "/en/cases" },
@@ -37,7 +38,7 @@ export type RouteKey = keyof typeof routes;
 // la URL no mezcle idiomas (/en#contact, no /en#contacto).
 export const anchors = {
   cycle: { es: "ciclo", en: "cycle" },
-  pricing: { es: "precio", en: "pricing" },
+  engagement: { es: "como-empezar", en: "getting-started" },
   contact: { es: "contacto", en: "contact" },
   about: { es: "experiencia", en: "experience" },
 } as const;

@@ -10,16 +10,16 @@ import DifferentiatorSection from "@/components/organisms/DifferentiatorSection"
 import HeroSection from "@/components/organisms/HeroSection";
 import IdealClientSection from "@/components/organisms/IdealClientSection";
 import PillarsSection from "@/components/organisms/PillarsSection";
-import PricingSection from "@/components/organisms/PricingSection";
+import EngagementSection from "@/components/organisms/EngagementSection";
 import ProblemSection from "@/components/organisms/ProblemSection";
 import SiteFooter from "@/components/organisms/SiteFooter";
 import SiteHeader from "@/components/organisms/SiteHeader";
 import { getContent } from "@/content";
 import { href, type Locale } from "@/lib/i18n";
-import { cycleOfferJsonLd, siteJsonLd } from "@/lib/structured-data";
+import { siteJsonLd } from "@/lib/structured-data";
 
 // El orden es el argumento de venta: problema del negocio → qué resolvemos →
-// por qué nosotros → cómo → qué cuesta → prueba → para quién → quién lo hace.
+// por qué nosotros → cómo → por dónde empezar → prueba → para quién → quién lo hace.
 export default function HomeTemplate({ locale }: { locale: Locale }) {
   const content = getContent(locale);
   const { home } = content;
@@ -27,7 +27,6 @@ export default function HomeTemplate({ locale }: { locale: Locale }) {
   return (
     <div className="flex flex-col">
       <JsonLd data={siteJsonLd(locale)} />
-      <JsonLd data={cycleOfferJsonLd(locale)} />
       <SiteHeader content={content} locale={locale} routeKey="home" />
       <HeroSection content={content} locale={locale} />
       <BrandsBar content={content} />
@@ -39,6 +38,8 @@ export default function HomeTemplate({ locale }: { locale: Locale }) {
         outcomeLabel={home.pillars.outcomeLabel}
         cta={home.pillars.cta}
         ctaHref={href("solve", locale)}
+        locale={locale}
+        linkLabel={home.pillars.linkLabel}
       />
       <DifferentiatorSection content={content} locale={locale} />
       <CycleSection content={content} locale={locale} />
@@ -48,7 +49,7 @@ export default function HomeTemplate({ locale }: { locale: Locale }) {
         tone="accent"
         image="/img/band-solucion.jpg"
       />
-      <PricingSection content={content} locale={locale} />
+      <EngagementSection content={content} locale={locale} />
       <CredentialsSection content={content} />
       <CasesTeaser content={content} locale={locale} />
       <IdealClientSection content={content} locale={locale} />

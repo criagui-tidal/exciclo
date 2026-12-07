@@ -29,7 +29,7 @@ export const contact = {
 };
 
 export const ogImageAlt =
-  "Exciclo · Optimización empresarial con tecnología e IA. Un ciclo de 4 semanas a precio fijo.";
+  "Exciclo · Technology & AI Assessment, modernización y agentes de IA en producción.";
 
 const ogLocales: Record<Locale, string> = {
   es: "es_CO",

@@ -3,9 +3,10 @@ import Eyebrow from "@/components/atoms/Eyebrow";
 import Heading from "@/components/atoms/Heading";
 import Section from "@/components/atoms/Section";
 import PillarCard, { type Pillar } from "@/components/molecules/PillarCard";
+import { href, type Locale, type RouteKey } from "@/lib/i18n";
 
-// Los tres pilares, en la home (resumidos) y en "Qué resolvemos" (con las
-// señales de que el problema existe). Es la misma sección con distinto detalle.
+// Las tres líneas de servicio, en la home (resumidas) y en "Servicios" (con
+// las señales de que el problema existe). Misma sección, distinto detalle.
 
 export default function PillarsSection({
   eyebrow,
@@ -15,11 +16,15 @@ export default function PillarsSection({
   signalsLabel,
   cta,
   ctaHref,
+  locale,
+  linkLabel,
   tone = "base",
 }: {
   eyebrow?: string;
   title?: string;
-  items: readonly Pillar[];
+  items: readonly (Pillar & { routeKey?: RouteKey })[];
+  locale: Locale;
+  linkLabel?: string;
   outcomeLabel: string;
   signalsLabel?: string;
   cta?: string;
@@ -42,6 +47,8 @@ export default function PillarsSection({
             pillar={pillar}
             outcomeLabel={outcomeLabel}
             signalsLabel={signalsLabel}
+            href={pillar.routeKey ? href(pillar.routeKey, locale) : undefined}
+            linkLabel={linkLabel}
           />
         ))}
       </div>

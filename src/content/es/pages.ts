@@ -5,59 +5,67 @@ export const pages = {
   // ───────────────────────────────────────────────────────── Qué resolvemos
   solve: {
     meta: {
-      title: "Qué resolvemos · Operaciones, tecnología e IA",
+      title: "Servicios · Assessment, modernización e IA con agentes",
       description:
-        "Tres problemas empresariales y una forma de resolverlos: optimizar operaciones, simplificar tecnología y convertir la IA en valor medible. Cada uno cabe en un ciclo de 4 semanas a precio fijo.",
+        "Tres líneas de servicio: Technology & AI Assessment (diagnóstico, arquitectura y roadmap), Modernization & Integration (integraciones, cloud, datos y automatización) y AI & Agentic Solutions (agentes, RAG, guardrails y despliegue).",
     },
     hero: {
-      eyebrow: "Qué resolvemos",
-      titleLead: "Tres problemas.",
-      titleAccent: "Una forma de resolverlos.",
+      eyebrow: "Servicios",
+      titleLead: "Tres líneas de servicio.",
+      titleAccent: "Un mismo criterio de arquitectura.",
       paragraphs: [
-        "No empezamos por la herramienta. Empezamos por el problema: dónde se pierde capacidad, dónde se acumula coste y dónde la tecnología dejó de devolver lo que se invirtió en ella.",
+        "Diagnosticar, modernizar y poner la IA a trabajar. Puede empezar por cualquiera de las tres, pero todas parten de lo mismo: entender el problema del negocio antes de elegir la tecnología.",
       ],
       ctaPrimary: "Agendar una conversación",
-      ctaSecondary: "Cómo funciona el Ciclo",
+      ctaSecondary: "Cómo trabajamos",
     },
     pillars: {
       outcomeLabel: "Resultado",
-      signalsLabel: "Señales de que le pasa",
+      signalsLabel: "Señales de que lo necesita",
+      linkLabel: "Ver el servicio",
       items: [
         {
           index: "01",
           color: "#1AA0AB",
-          title: "Optimizar operaciones",
-          body: "Encontramos procesos que consumen demasiado tiempo, dinero o capacidad y rediseñamos cómo deberían funcionar.",
+          title: "Technology & AI Assessment",
+          subtitle: "Diagnóstico, oportunidades, arquitectura y roadmap",
+          body: "Evaluamos su tecnología, sus procesos y sus datos para saber dónde se pierde valor, qué conviene modernizar y dónde la IA puede producir un resultado medible.",
           outcome:
-            "Más capacidad, menos trabajo manual y operaciones más eficientes.",
+            "Un mapa de valor, una arquitectura objetivo y un roadmap priorizado para decidir con datos.",
+          routeKey: "assessment" as const,
           signals: [
-            "El equipo crece al mismo ritmo que el volumen",
-            "Tareas que se repiten entre sistemas que no se hablan",
-            "Información que alguien consolida a mano cada semana",
+            "Hay que decidir inversiones tecnológicas sin una visión completa",
+            "Proveedores y licencias que nadie ha revisado en años",
+            "La dirección pide una estrategia de IA y no hay por dónde empezar",
           ],
         },
         {
           index: "02",
           color: "#58BD8C",
-          title: "Simplificar tecnología",
-          body: "Identificamos complejidad, duplicación, integraciones innecesarias y oportunidades de modernización.",
+          title: "Modernization & Integration",
+          subtitle: "Modernización, integraciones, cloud, datos y automatización",
+          body: "Modernizamos plataformas e integraciones, movemos a cloud lo que tiene sentido mover, ordenamos los datos y automatizamos el trabajo que hoy pasa de mano en mano.",
           outcome:
-            "Menos fricción, mejor arquitectura y mayor control sobre la inversión tecnológica.",
+            "Una tecnología más simple, más barata de operar y preparada para crecer y para la IA.",
+          routeKey: "modernization" as const,
           signals: [
-            "Proveedores y licencias que nadie ha revisado en años",
             "Integraciones que solo entiende una persona",
             "Cambios simples que tardan semanas en salir",
+            "Información que alguien consolida a mano cada semana",
           ],
         },
         {
           index: "03",
           color: "#FBBD0C",
-          title: "Convertir IA en valor",
-          body: "Identificamos dónde la IA puede producir un impacto real y construimos los primeros casos de uso con métricas claras.",
-          outcome: "Soluciones de IA conectadas al negocio, no pilotos aislados.",
+          title: "AI & Agentic Solutions",
+          subtitle: "Procesos, agentes, RAG, integraciones, guardrails y despliegue",
+          body: "Identificamos los procesos donde un agente aporta valor, lo diseñamos, lo conectamos a sus sistemas y a su conocimiento interno, y lo desplegamos con reglas y supervisión humana.",
+          outcome:
+            "Agentes de IA trabajando en producción, con métricas claras. No pilotos aislados.",
+          routeKey: "aiValue" as const,
           signals: [
-            "Pilotos que no llegaron a producción",
-            "Herramientas contratadas sin un caso de negocio detrás",
+            "Pilotos de IA que no llegaron a producción",
+            "Equipos que responden las mismas preguntas todos los días",
             "Nadie sabe decir cuánto valor ha generado la IA hasta hoy",
           ],
         },
@@ -66,13 +74,13 @@ export const pages = {
     catalog: {
       eyebrow: "Concretamente",
       title: "Qué cabe en un ciclo de 4 semanas.",
-      lead: "Los pilares explican el nivel al que trabajamos. Esta es la lista concreta de problemas que más vemos, y con qué los resolvemos. Si el suyo se parece a alguno, ya lo hemos resuelto antes.",
+      lead: "Las líneas de servicio explican el nivel al que trabajamos. Esta es la lista concreta de problemas que más vemos, y con qué los resolvemos. Si el suyo se parece a alguno, ya lo hemos resuelto antes.",
       problemLabel: "El problema",
       solutionLabel: "En un ciclo",
       featuredEyebrow: "Donde nuestra experiencia marca la diferencia",
       closingTitle: "¿Su problema no está en la lista?",
       closingBody:
-        "Casi siempre se parece a alguno. La semana 1 del ciclo existe justamente para eso: diagnosticamos su operación y le decimos con datos qué se puede resolver, antes de construir nada.",
+        "Casi siempre se parece a alguno. Y si no, para eso existe el Assessment: diagnosticamos su tecnología y le decimos con datos qué se puede resolver, antes de construir nada.",
     },
   },
 
@@ -84,19 +92,20 @@ export const pages = {
         "Arquitectura, integraciones, proveedores y coste: lo que se acumula cuando nadie lo revisa entero.",
     },
     meta: {
-      title: "Evaluación de valor de tecnología e IA",
+      title: "Technology & AI Assessment · Diagnóstico, arquitectura y roadmap",
       description:
-        "Evaluación ejecutiva para entender dónde invertir, dónde optimizar y dónde simplificar antes de seguir aumentando su stack tecnológico. Incluye un mapa de valor y un roadmap priorizado a 12-24 meses.",
+        "Diagnóstico ejecutivo de tecnología e IA: dónde invertir, qué modernizar y dónde aplicar IA y agentes. Incluye un mapa de valor, una arquitectura objetivo y un roadmap priorizado a 12-24 meses.",
     },
     hero: {
-      eyebrow: "Evaluación ejecutiva",
-      titleLead: "¿Cuánto valor está generando",
-      titleAccent: "realmente su tecnología?",
+      eyebrow: "Technology & AI Assessment",
+      titleLead: "¿Cuánto valor está generando su tecnología,",
+      titleAccent: "y dónde puede generarlo la IA?",
       paragraphs: [
-        "Una evaluación para empresas que necesitan entender dónde invertir, dónde optimizar y dónde simplificar antes de seguir aumentando su stack tecnológico.",
+        "Un diagnóstico para empresas que necesitan decidir dónde invertir, qué modernizar y dónde aplicar IA antes de seguir sumando herramientas a su stack.",
+        "Termina con una arquitectura objetivo y un roadmap priorizado, no con una lista de buenas intenciones.",
       ],
-      note: "Para CIO, CTO, CFO y COO",
-      ctaPrimary: "Solicitar evaluación",
+      note: "Para CEO, CIO, CTO, CFO y COO",
+      ctaPrimary: "Solicitar un Assessment",
       ctaSecondary: "Hablar antes con Exciclo",
     },
     dimensions: {
@@ -151,49 +160,50 @@ export const pages = {
         "dónde se está perdiendo valor",
         "qué debería optimizarse",
         "qué debería modernizarse",
-        "dónde tiene sentido aplicar IA",
+        "dónde tiene sentido aplicar IA y agentes",
+        "cuál es la arquitectura objetivo",
         "qué iniciativas deberían venir primero",
       ],
       closing:
         "Y un roadmap priorizado para los próximos 12-24 meses, con la decisión de inversión que corresponde a cada iniciativa.",
     },
     next: {
-      title: "La evaluación no termina en un informe.",
-      body: "Cuando una de las oportunidades identificadas merece resolverse, entra directamente en un Ciclo Exciclo de 4 semanas y sale funcionando.",
-      cta: "Conocer el Ciclo",
+      title: "El Assessment no termina en un informe.",
+      body: "Cada iniciativa del roadmap que merece resolverse entra directamente en un ciclo de Modernization o de AI & Agentic Solutions, y sale funcionando.",
+      cta: "Cómo trabajamos",
     },
   },
 
   // ───────────────────────────────────────────────────────────── IA y valor
   aiValue: {
     meta: {
-      title: "IA y valor · Dónde la inteligencia artificial cambia el negocio",
+      title: "AI & Agentic Solutions · Agentes de IA en producción",
       description:
-        "La IA está pasando de los experimentos a formar parte de las operaciones. Identificamos dónde la combinación de IA, datos, procesos y tecnología produce un resultado medible, y construimos el primer caso de uso.",
+        "Identificamos los procesos donde la IA aporta valor y diseñamos, integramos y desplegamos agentes con RAG sobre su conocimiento interno, conexión a sus sistemas, guardrails y supervisión humana.",
     },
     hero: {
-      eyebrow: "IA y valor",
+      eyebrow: "AI & Agentic Solutions",
       titleLead: "La pregunta no es qué puede hacer la IA.",
-      titleAccent: "Es dónde puede cambiar su negocio.",
+      titleAccent: "Es qué trabajo puede hacer un agente en su empresa.",
       paragraphs: [
-        "La IA está pasando de los experimentos a formar parte de las operaciones. Pero implementar una herramienta no garantiza crear valor.",
-        "Exciclo identifica oportunidades donde la combinación de IA, datos, procesos y tecnología puede producir un resultado medible.",
+        "La IA está pasando de los experimentos a formar parte de las operaciones. Pero un piloto que funciona en una demo no es un agente que funciona en producción.",
+        "Exciclo identifica los procesos adecuados, diseña los agentes, los conecta a sus sistemas y a sus datos, y los despliega con reglas claras sobre qué pueden hacer y qué no.",
       ],
-      ctaPrimary: "Evaluar una oportunidad",
-      ctaSecondary: "Ver la evaluación de valor",
+      ctaPrimary: "Evaluar un proceso",
+      ctaSecondary: "Ver el Assessment",
     },
     columns: {
-      eyebrow: "Cómo trabajamos la IA",
-      title: "Identificar. Construir. Medir.",
+      eyebrow: "Cómo llevamos la IA a producción",
+      title: "Identificar. Construir. Operar.",
       items: [
         {
           title: "Identificamos",
           color: "#1AA0AB",
           items: [
             "Procesos candidatos",
-            "Datos disponibles",
-            "Oportunidades de automatización",
+            "Datos y conocimiento disponibles",
             "Casos de uso de agentes",
+            "Nivel de autonomía adecuado",
             "Riesgos y dependencias",
             "Métricas de éxito",
           ],
@@ -202,31 +212,94 @@ export const pages = {
           title: "Construimos",
           color: "#58BD8C",
           items: [
-            "Prototipos",
-            "MVPs",
-            "Automatizaciones",
-            "Agentes",
-            "Integraciones",
-            "Nuevos flujos de trabajo",
+            "Agentes de IA",
+            "RAG sobre sus documentos",
+            "Integraciones con sus sistemas (APIs, MCP)",
+            "Guardrails y supervisión humana",
+            "Evaluación de calidad",
+            "Despliegue en su cloud",
           ],
         },
         {
-          title: "Medimos",
+          title: "Operamos y medimos",
           color: "#FBBD0C",
           items: [
-            "Tiempo",
-            "Coste",
+            "Tiempo ahorrado",
+            "Coste por tarea",
             "Capacidad",
-            "Productividad",
+            "Calidad de las respuestas",
+            "Trazabilidad",
             "Ingresos",
-            "Calidad",
           ],
         },
       ],
     },
     statement: {
       lead: "No hacemos IA por hacer IA.",
-      emphasis: "La hacemos cuando resuelve un problema que importa.",
+      emphasis: "La ponemos a trabajar donde resuelve un problema que importa.",
+    },
+  },
+
+  // ─────────────────────────────────────────────────── Modernización
+  modernization: {
+    meta: {
+      title: "Modernization & Integration · Modernización, cloud y datos",
+      description:
+        "Modernizamos plataformas e integraciones, migramos a cloud lo que tiene sentido, ordenamos los datos y automatizamos procesos, sin detener la operación. Arquitectura con experiencia enterprise.",
+    },
+    hero: {
+      eyebrow: "Modernization & Integration",
+      titleLead: "Una tecnología que acompaña al negocio,",
+      titleAccent: "en lugar de frenarlo.",
+      paragraphs: [
+        "Sistemas legados, integraciones frágiles y datos dispersos hacen que cada cambio sea lento y caro, y que la IA no tenga sobre qué trabajar.",
+        "Exciclo moderniza por partes, con una arquitectura objetivo clara y sin detener la operación: cada ciclo deja una pieza funcionando.",
+      ],
+      ctaPrimary: "Hablar de su plataforma",
+      ctaSecondary: "Ver el Assessment",
+    },
+    columns: {
+      eyebrow: "Qué modernizamos",
+      title: "Plataformas. Integraciones. Datos.",
+      items: [
+        {
+          title: "Plataformas y cloud",
+          color: "#1AA0AB",
+          items: [
+            "Arquitectura objetivo",
+            "Comercio digital composable",
+            "Migración a cloud",
+            "Reducción de costes de operación",
+            "Desacople de sistemas legados",
+          ],
+        },
+        {
+          title: "Integraciones",
+          color: "#58BD8C",
+          items: [
+            "ERP, CRM y ecommerce conectados",
+            "APIs y eventos",
+            "SAP y sistemas propios",
+            "Precios, inventario y pedidos",
+            "Monitoreo de integraciones",
+          ],
+        },
+        {
+          title: "Datos y automatización",
+          color: "#FBBD0C",
+          items: [
+            "Datos ordenados y accesibles",
+            "Tableros automáticos",
+            "Flujos entre sistemas",
+            "Eliminación de digitación manual",
+            "Base preparada para la IA",
+          ],
+        },
+      ],
+    },
+    statement: {
+      lead: "Modernizar no es cambiarlo todo.",
+      emphasis: "Es cambiar primero lo que más frena al negocio.",
     },
   },
 
@@ -238,7 +311,7 @@ export const pages = {
         "Experiencia enterprise, sin la maquinaria de una gran consultora.",
     },
     meta: {
-      title: "Para empresas · Operaciones, tecnología e IA a nivel ejecutivo",
+      title: "Para empresas · Tecnología e IA a nivel ejecutivo",
       description:
         "La experiencia que espera de una gran consultora, con la velocidad que una gran consultora no siempre puede ofrecer. Exciclo trabaja directamente con CEO, CFO, COO, CIO y CTO sobre problemas concretos.",
     },
@@ -248,10 +321,10 @@ export const pages = {
       titleAccent:
         "La velocidad que una gran consultora no siempre puede ofrecer.",
       paragraphs: [
-        "Exciclo trabaja directamente con líderes empresariales para resolver problemas concretos de operación, tecnología e IA. Sin capas intermedias y sin equipos que cambian en el camino.",
+        "Exciclo trabaja directamente con líderes empresariales en tres frentes: diagnosticar su tecnología, modernizarla y llevar la IA a producción. Sin capas intermedias y sin equipos que cambian en el camino.",
       ],
       ctaPrimary: "Hablar con Exciclo",
-      ctaSecondary: "Ver la evaluación de valor",
+      ctaSecondary: "Ver el Assessment",
     },
     roles: {
       eyebrow: "Según dónde esté el problema",
@@ -284,7 +357,7 @@ export const pages = {
         },
         {
           role: "Para líderes de IA",
-          body: "Convierta experimentos de IA en capacidades operativas medibles.",
+          body: "Convierta experimentos de IA en agentes que trabajan en producción, con métricas y guardrails.",
           color: "#58BD8C",
         },
       ],
@@ -405,7 +478,7 @@ export const pages = {
     meta: {
       title: "Colombia · Tecnología empresarial para la próxima etapa",
       description:
-        "Las empresas colombianas están acelerando la adopción de tecnología, automatización e IA. Exciclo ayuda a optimizar operaciones, simplificar tecnología, priorizar inversiones y convertir la IA en resultados.",
+        "Las empresas colombianas están acelerando la adopción de tecnología, automatización e IA. Exciclo ayuda a diagnosticar su tecnología, modernizar sus plataformas y poner agentes de IA a trabajar en producción.",
     },
     hero: {
       eyebrow: "Colombia",
@@ -416,16 +489,16 @@ export const pages = {
         "El reto ya no es solamente digitalizar. Es conseguir que las inversiones realizadas generen más productividad, capacidad y crecimiento.",
       ],
       ctaPrimary: "Hablar con Exciclo",
-      ctaSecondary: "Ver la evaluación de valor",
+      ctaSecondary: "Ver el Assessment",
     },
     help: {
       eyebrow: "En qué ayudamos",
       title: "Exciclo ayuda a las empresas colombianas a:",
       items: [
-        { title: "Optimizar operaciones", color: "#1AA0AB" },
-        { title: "Simplificar tecnología", color: "#58BD8C" },
-        { title: "Priorizar inversiones", color: "#FBBD0C" },
-        { title: "Convertir IA en resultados", color: "#102A50" },
+        { title: "Diagnosticar su tecnología y su IA", color: "#1AA0AB" },
+        { title: "Priorizar inversiones con un roadmap", color: "#58BD8C" },
+        { title: "Modernizar plataformas e integraciones", color: "#FBBD0C" },
+        { title: "Poner agentes de IA en producción", color: "#102A50" },
       ],
     },
     closing: {

@@ -1,14 +1,18 @@
+import Link from "next/link";
+
 import CheckIcon from "@/components/atoms/CheckIcon";
 import Eyebrow from "@/components/atoms/Eyebrow";
 
-// Los tres pilares del posicionamiento V2. La home los muestra sin `signals`;
-// la página "Qué resolvemos" los amplía con las señales de que el problema
-// existe, que es lo que hace que el lector se reconozca.
+// Las tres líneas de servicio. La home las muestra sin `signals`; la página
+// "Servicios" las amplía con las señales de que el problema existe, que es lo
+// que hace que el lector se reconozca. `subtitle` es la bajada en el idioma de
+// la página, porque el nombre del servicio se mantiene en inglés.
 
 export type Pillar = {
   index: string;
   color: string;
   title: string;
+  subtitle?: string;
   body: string;
   outcome: string;
   signals?: string[];
@@ -18,10 +22,14 @@ export default function PillarCard({
   pillar,
   outcomeLabel,
   signalsLabel,
+  href,
+  linkLabel,
 }: {
   pillar: Pillar;
   outcomeLabel: string;
   signalsLabel?: string;
+  href?: string;
+  linkLabel?: string;
 }) {
   return (
     <article className="flex h-full flex-col gap-5 rounded-[20px] border border-border bg-surface p-7 lg:p-8">
@@ -31,9 +39,16 @@ export default function PillarCard({
       >
         {pillar.index}
       </div>
-      <h3 className="m-0 font-display text-[26px] font-bold leading-[1.12] text-balance">
-        {pillar.title}
-      </h3>
+      <div className="flex flex-col gap-2">
+        <h3 className="m-0 font-display text-[26px] font-bold leading-[1.12] text-balance">
+          {pillar.title}
+        </h3>
+        {pillar.subtitle ? (
+          <p className="m-0 text-[15px] font-semibold leading-snug text-muted">
+            {pillar.subtitle}
+          </p>
+        ) : null}
+      </div>
       <p className="m-0 text-[17px] leading-relaxed text-body">{pillar.body}</p>
 
       {pillar.signals && signalsLabel ? (
@@ -64,6 +79,14 @@ export default function PillarCard({
           <CheckIcon />
           <span>{pillar.outcome}</span>
         </div>
+        {href && linkLabel ? (
+          <Link
+            href={href}
+            className="mt-2 self-start text-[16px] font-semibold text-accent underline-offset-4 hover:underline"
+          >
+            {linkLabel} →
+          </Link>
+        ) : null}
       </div>
     </article>
   );

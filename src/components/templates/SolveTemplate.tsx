@@ -20,6 +20,8 @@ export default function SolveTemplate({ locale }: { locale: Locale }) {
         items={solve.pillars.items}
         outcomeLabel={solve.pillars.outcomeLabel}
         signalsLabel={solve.pillars.signalsLabel}
+        locale={locale}
+        linkLabel={solve.pillars.linkLabel}
         tone="alt"
       />
       <CatalogSection content={content} />

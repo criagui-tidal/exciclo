@@ -5,7 +5,7 @@
 // Solo se declara aquí lo que la web ya afirma en su texto visible.
 
 import { getContent } from "@/content";
-import { href, hreflangs, locales, type Locale } from "@/lib/i18n";
+import { href, hreflangs, type Locale } from "@/lib/i18n";
 import { contact, siteName, siteUrl } from "@/lib/site";
 
 const founderId = `${siteUrl}/#cristian`;
@@ -44,7 +44,8 @@ export function siteJsonLd(locale: Locale) {
           itemOffered: {
             "@type": "Service",
             name: pillar.title,
-            description: pillar.body,
+            description: `${pillar.subtitle}. ${pillar.body}`,
+            url: `${siteUrl}${href(pillar.routeKey, locale)}`,
           },
         })),
       },
@@ -66,28 +67,5 @@ export function siteJsonLd(locale: Locale) {
         publisher: { "@id": organizationId },
       },
     ],
-  };
-}
-
-// El ciclo como oferta con precio: es la información que más se consulta y la
-// que conviene que quede explícita para buscadores y asistentes.
-export function cycleOfferJsonLd(locale: Locale) {
-  const { pricing, cycle } = getContent(locale).home;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: cycle.eyebrow,
-    description: cycle.lead,
-    provider: { "@id": organizationId },
-    serviceType: cycle.title,
-    availableLanguage: locales.map((loc) => hreflangs[loc]),
-    offers: {
-      "@type": "Offer",
-      price: "9000",
-      priceCurrency: "USD",
-      description: pricing.per,
-      url: `${siteUrl}${href("home", locale)}`,
-    },
   };
 }
