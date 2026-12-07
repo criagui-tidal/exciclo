@@ -53,7 +53,7 @@ export function siteJsonLd(locale: Locale) {
         "@type": "Person",
         "@id": founderId,
         name: "Cristian Aguirre Montes",
-        jobTitle: content.about.hero.eyebrow,
+        jobTitle: content.about.founderTitle,
         description: content.home.about.paragraphs[0],
         worksFor: { "@id": organizationId },
         sameAs: [contact.linkedin],

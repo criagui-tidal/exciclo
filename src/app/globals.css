@@ -42,6 +42,17 @@
     border-top: 1px solid var(--color-border);
   }
 
+  /* Con el header fijo, los saltos a anclas (#contact, #cycle) quedarían
+     tapados por él: se reserva su altura (h-20 / sm:h-24). */
+  html {
+    scroll-padding-top: 5rem;
+  }
+  @media (min-width: 40rem) {
+    html {
+      scroll-padding-top: 6rem;
+    }
+  }
+
   body {
     background: var(--color-cream);
     color: var(--color-ink);

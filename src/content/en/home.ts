@@ -9,15 +9,20 @@ export const home = {
   },
 
   hero: {
-    eyebrow: "Assessment · Modernization · AI & agents",
-    titleLead: "Enterprise architecture and judgment to",
-    titleAccent: "take your technology and AI into production.",
+    eyebrow: "Technology and artificial intelligence advisory",
+    titleLead: "Turn your technology and AI investment into",
+    titleAccent: "measurable business results.",
     paragraphs: [
-      "First we understand where your technology stands and where AI can create value. Then we modernize what holds the business back and put agents to work on real processes.",
-      "No reports left in a drawer: every stage ends in a clear decision or in something working.",
+      "We help leadership decide where to invest, simplify what is slowing the company down and put artificial intelligence to work in day-to-day operations.",
+      "Short cycles, fixed scope and a concrete outcome at every stage.",
     ],
     note: "20+ years of enterprise experience · 4-week cycles · Fixed scope",
-    ctaPrimary: "Book a conversation",
+    stats: [
+      { value: "20+", label: "years leading technology for global brands" },
+      { value: "4", label: "weeks per cycle, with a tangible outcome" },
+      { value: "6,500", label: "stores running on a single platform" },
+    ],
+    ctaPrimary: "Request a conversation",
     ctaSecondary: "How we work",
   },
 
@@ -28,66 +33,79 @@ export const home = {
 
   problem: {
     eyebrow: "The starting point",
-    title: "More systems, more vendors, more AI. Not always more value.",
+    title: "More technology spend doesn't always mean more results.",
     paragraphs: [
-      "Businesses have accumulated systems, integrations, vendors and, now, AI tools. Each decision made sense on its own.",
-      "The result is often technology that is expensive to run, hard to change, and AI pilots that never reach operations.",
-      "Exciclo brings order to that starting point and turns it into a plan you can execute.",
+      "Over the years, companies add platforms, vendors and, now, AI initiatives. Each decision made sense on its own.",
+      "The result is often technology spend that is hard to justify, operations that are slow to adapt and AI pilots that never deliver a return.",
+      "Exciclo brings order to that starting point and turns it into an investment plan leadership can execute.",
     ],
     cards: [
       {
-        title: "No clear map",
-        body: "Nobody has a complete view of the architecture, the costs and where to invest first.",
+        title: "Decisions without visibility",
+        body: "There is no complete view of what the company has, what it costs and where to invest first.",
         color: "#1AA0AB",
       },
       {
-        title: "Technology that slows you down",
-        body: "Legacy systems, fragile integrations and scattered data make every change slow.",
+        title: "Technology that slows the business",
+        body: "Ageing platforms and manual processes that raise operating costs and delay every new initiative.",
         color: "#58BD8C",
       },
       {
-        title: "AI with no path to production",
-        body: "Promising pilots with no business case, no prepared data and no rules to operate safely.",
+        title: "AI without a return",
+        body: "Promising pilots that never reach operations because they lack a clear business case and a plan to scale safely.",
         color: "#FBBD0C",
       },
     ],
-    closing: "We don't start with the technology. We start with the problem.",
+    closing: "We don't start with the technology. We start with the business problem.",
+  },
+
+  strategyBand: {
+    image: "/img/estrategia.jpg",
+    alt: "Leadership team prioritizing initiatives in a working session",
+    caption:
+      "First, decide what deserves investment. Then execute, one cycle at a time.",
   },
 
   pillars: {
     eyebrow: "Services",
-    title: "Three service lines. One architectural standard.",
+    title: "Three ways to create value. One standard.",
     outcomeLabel: "Outcome",
     items: [
       {
         index: "01",
         color: "#1AA0AB",
         title: "Technology & AI Assessment",
-        subtitle: "Diagnosis, opportunities, architecture and roadmap",
-        body: "We assess your technology, processes and data to find where value is lost, what is worth modernizing and where AI can produce a measurable result.",
+        subtitle: "Know where to invest, and in what order",
+        body: "We review your technology, processes and information to find where money is being lost, what is worth renewing and where AI can deliver a measurable return.",
         outcome:
-          "A value map, a target architecture and a prioritized roadmap to decide with data.",
+          "A prioritized investment plan, with the expected impact of each initiative.",
         routeKey: "assessment" as const,
+        image: "/img/servicio-assessment.jpg",
+        imageAlt: "Business dashboard on a laptop",
       },
       {
         index: "02",
         color: "#58BD8C",
         title: "Modernization & Integration",
-        subtitle: "Modernization, integrations, cloud, data and automation",
-        body: "We modernize platforms and integrations, move to the cloud what makes sense to move, organize the data and automate the work that is passed from hand to hand today.",
+        subtitle: "Leaner, more agile operations",
+        body: "We renew the platforms holding the business back, connect the areas that work in silos today and automate repetitive tasks, without stopping operations.",
         outcome:
-          "Simpler technology, cheaper to run and ready to grow and to support AI.",
+          "Lower operating costs and a company ready to grow and to make the most of AI.",
         routeKey: "modernization" as const,
+        image: "/img/servicio-modernizacion.jpg",
+        imageAlt: "Professional reviewing the company's technology infrastructure",
       },
       {
         index: "03",
         color: "#FBBD0C",
         title: "AI & Agentic Solutions",
-        subtitle: "Processes, agents, RAG, integrations, guardrails and deployment",
-        body: "We identify the processes where an agent adds value, design it, connect it to your systems and internal knowledge, and deploy it with rules and human oversight.",
+        subtitle: "AI working on real processes",
+        body: "We pick the processes where AI saves the most time and money, put it to work with your company's own information and deploy it under your team's control and oversight.",
         outcome:
-          "AI agents working in production, with clear metrics. Not isolated pilots.",
+          "AI assistants in daily operations, with measurable results. Not isolated pilots.",
         routeKey: "aiValue" as const,
+        image: "/img/servicio-ia.jpg",
+        imageAlt: "Abstract representation of artificial intelligence",
       },
     ],
     linkLabel: "See the service",
@@ -96,7 +114,7 @@ export const home = {
 
   differentiator: {
     title: "Enterprise experience. Without the machinery of a large consultancy.",
-    lead: "For more than 20 years, we've designed architectures and led technology transformations for global brands and organizations. Exciclo brings that experience directly to your business.",
+    lead: "For more than 20 years, we've led technology transformations for global brands and organizations. Exciclo puts that experience directly at the service of your leadership team.",
     points: [
       "No junior teams preparing the diagnosis.",
       "No months of proposals before getting started.",
@@ -117,7 +135,7 @@ export const home = {
         week: "WEEK 1",
         title: "Understand",
         description:
-          "We analyze the business, the processes, the data and the technology involved. We identify where the greatest opportunity for impact sits.",
+          "We analyze the business, the processes and the technology involved. We identify where the greatest opportunity for impact sits.",
         highlight: false,
       },
       {
@@ -126,7 +144,7 @@ export const home = {
         week: "WEEK 2",
         title: "Prioritize",
         description:
-          "We assess options by impact, investment, feasibility and risk. We design the architecture and agree on what deserves to be built.",
+          "We compare options by impact, investment and risk. We agree with leadership on what deserves to be executed.",
         highlight: false,
       },
       {
@@ -135,7 +153,7 @@ export const home = {
         week: "WEEKS 3 AND 4",
         title: "Solve",
         description:
-          "We build and implement: an integration, a modernization or an agent. Your team tests it, gets trained and starts using it.",
+          "We implement the agreed solution. Your team tests it, gets trained and starts using it day to day.",
         highlight: false,
       },
       {
@@ -167,7 +185,7 @@ export const home = {
 
   deliverable: {
     lead: "We don't hand over recommendations for someone else to implement.",
-    emphasis: "We design the architecture and leave it working.",
+    emphasis: "We design the solution and leave it working.",
   },
 
   engagement: {
@@ -177,18 +195,18 @@ export const home = {
     entrySubtitle: "Technology & AI Assessment",
     includesLabel: "Includes",
     includes: [
-      "Diagnosis of technology, processes and data",
-      "Map of modernization and AI opportunities",
-      "Target architecture",
-      "Prioritized AI and agent use cases",
-      "Roadmap with the investment for each initiative",
+      "Diagnosis of technology, processes and information",
+      "Map of savings, improvement and AI opportunities",
+      "A view of how your technology should evolve",
+      "AI initiatives prioritized by return",
+      "Investment plan with the cost and impact of each initiative",
       "Recommendation for the first execution cycle",
     ],
     note: "Scope and proposal agreed before we start. No billable hours, no open-ended budgets.",
-    cta: "Book a conversation",
+    cta: "Request a conversation",
     asideTitle: "If you already know what you need",
     asideBody:
-      "You don't have to start with the Assessment. If the problem is already clear, we go straight into a Modernization or an AI & Agentic Solutions cycle.",
+      "You don't have to start with the Assessment. If the problem is already clear, we go straight into a modernization or artificial intelligence cycle.",
     continuousEyebrow: "After the first cycle",
     continuousTitle: "Exciclo Continuous",
     continuousBody:
@@ -209,7 +227,7 @@ export const home = {
 
   cases: {
     eyebrow: "Cases",
-    title: "From technology complexity to enterprise platform.",
+    title: "From complexity to results at scale.",
     lead: "Projects delivered at real scale, carrying the commercial and operational complexity a large business actually has.",
     cta: "See the cases",
   },
@@ -223,7 +241,7 @@ export const home = {
       "have accumulated systems, integrations and vendors",
       "need to modernize without stopping operations",
       "want to take AI beyond pilots",
-      "have processes where an AI agent can save hours every week",
+      "have processes where AI can save hours of work every week",
       "need to demonstrate return on their investments",
       "want to move forward without starting a multi-year transformation",
     ],
@@ -232,12 +250,19 @@ export const home = {
     cta: "Tell us the problem",
   },
 
+  resultsBand: {
+    image: "/img/resultados.jpg",
+    alt: "Two executives celebrating a result in a meeting",
+    caption:
+      "Every cycle ends in a decision made or something working. Never in a filed-away report.",
+  },
+
   about: {
     eyebrow: "Who is behind it",
     title: "Experience built at enterprise scale.",
     paragraphs: [
       "I'm Cristian Aguirre Montes, a solution architect and engineering leader with more than 20 years working with global organizations and brands.",
-      "I've designed architectures and led teams across Europe, Latin America and other markets, from building technology centers to digital platforms used by thousands of stores. Today I apply that same judgment to AI and agents.",
+      "I've led teams and transformations across Europe, Latin America and other markets, from building technology centers to digital platforms used by thousands of stores. Today I apply that same judgment to artificial intelligence.",
       "At Exciclo I bring that experience directly to businesses in the region. No unnecessary layers. No interchangeable teams. Straight to the experience the problem calls for.",
     ],
     imageAlt: "Cristian Aguirre Montes, founder of Exciclo",

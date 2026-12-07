@@ -1,4 +1,5 @@
 import JsonLd from "@/components/atoms/JsonLd";
+import MediaBand from "@/components/molecules/MediaBand";
 import StatementBand from "@/components/molecules/StatementBand";
 import AboutSection from "@/components/organisms/AboutSection";
 import BrandsBar from "@/components/organisms/BrandsBar";
@@ -31,6 +32,11 @@ export default function HomeTemplate({ locale }: { locale: Locale }) {
       <HeroSection content={content} locale={locale} />
       <BrandsBar content={content} />
       <ProblemSection content={content} />
+      <MediaBand
+        src={home.strategyBand.image}
+        alt={home.strategyBand.alt}
+        caption={home.strategyBand.caption}
+      />
       <PillarsSection
         eyebrow={home.pillars.eyebrow}
         title={home.pillars.title}
@@ -53,6 +59,11 @@ export default function HomeTemplate({ locale }: { locale: Locale }) {
       <CredentialsSection content={content} />
       <CasesTeaser content={content} locale={locale} />
       <IdealClientSection content={content} locale={locale} />
+      <MediaBand
+        src={home.resultsBand.image}
+        alt={home.resultsBand.alt}
+        caption={home.resultsBand.caption}
+      />
       <AboutSection content={content} locale={locale} />
       <StatementBand
         lead={home.signature.lead}

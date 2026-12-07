@@ -15,7 +15,9 @@ export default function CasesTeaser({
   locale: Locale;
 }) {
   const teaser = content.home.cases;
-  const featured = content.cases.items[0];
+  const featured =
+    content.cases.items.find((item) => item.slug === "comex") ??
+    content.cases.items[0];
 
   return (
     <Section tone="alt" className="flex flex-col gap-10">
@@ -26,6 +28,8 @@ export default function CasesTeaser({
       <CaseCard
         item={featured}
         scaleLabel={content.cases.scaleLabel}
+        kindLabel={content.cases.kindLabels[featured.kind]}
+        roleLabel={content.cases.roleLabel}
         readMore={content.cases.readMore}
         href={href("caseComex", locale)}
       />

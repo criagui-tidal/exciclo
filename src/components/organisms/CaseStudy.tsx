@@ -32,6 +32,9 @@ export default function CaseStudy({
         <Heading as="h1" className="max-w-[880px]">
           {comex.title}
         </Heading>
+        <p className="m-0 max-w-[720px] text-[15px] leading-relaxed text-muted">
+          {comex.provenance}
+        </p>
         <div className="flex flex-col gap-3 border-t border-border pt-8">
           <Eyebrow tone="muted" className="text-[13px] tracking-[0.12em]">
             {comex.scaleLabel}

@@ -18,14 +18,39 @@ export const common = {
       { key: "about" as const, label: "About" },
     ],
     cycleLabel: "How we work",
-    cta: "Book a conversation",
+    cta: "Request a conversation",
     switchTo: "Español",
     switchLabel: "Ver el sitio en español",
+  },
+
+  form: {
+    title: "Tell us about the problem",
+    fields: {
+      firstname: "First name",
+      lastname: "Last name",
+      email: "Work email",
+      company: "Company",
+      jobtitle: "Job title",
+      message: "What would you like to solve?",
+    },
+    messagePlaceholder:
+      "For example: we want to know where to apply AI in operations, or to renew a platform that is holding us back.",
+    consent:
+      "I agree that Exciclo may process my data to respond to this request.",
+    submit: "Send request",
+    sending: "Sending…",
+    successTitle: "Thank you. We've received your request.",
+    successBody:
+      "We'll get back to you within one business day to schedule the conversation.",
+    error:
+      "We couldn't send the form. Please try again or reach us on WhatsApp or by email.",
+    required: "Required",
   },
 
   contact: {
     whatsapp: "Message on WhatsApp",
     email: "Send an email",
+    or: "Or, if you prefer, reach us directly:",
   },
 
   footer: {

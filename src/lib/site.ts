@@ -28,6 +28,18 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/cristianaguirremontes/",
 };
 
+// Formulario de contacto de HubSpot. Ambos identificadores son públicos (van
+// igual en el código de inserción de HubSpot), así que pueden vivir aquí; las
+// variables de entorno solo sirven para apuntar a otro formulario en pruebas.
+// `formId` es el GUID de "Exciclo - Contacto web" (HubSpot → Marketing →
+// Formularios), región na1.
+export const hubspot = {
+  portalId: process.env.NEXT_PUBLIC_HUBSPOT_PORTAL_ID ?? "52426654",
+  formId:
+    process.env.NEXT_PUBLIC_HUBSPOT_FORM_ID ??
+    "6eedbedf-b711-43e8-8383-16c0465ab4fb",
+};
+
 export const ogImageAlt =
   "Exciclo · Technology & AI Assessment, modernización y agentes de IA en producción.";
 

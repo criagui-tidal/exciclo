@@ -10,15 +10,20 @@ export const home = {
   },
 
   hero: {
-    eyebrow: "Assessment · Modernización · IA y agentes",
-    titleLead: "Arquitectura y criterio enterprise para",
-    titleAccent: "llevar su tecnología y su IA a producción.",
+    eyebrow: "Consultoría en tecnología e inteligencia artificial",
+    titleLead: "Convierta su inversión en tecnología e IA en",
+    titleAccent: "resultados de negocio medibles.",
     paragraphs: [
-      "Primero entendemos dónde está su tecnología y dónde puede crear valor la IA. Después modernizamos lo que frena al negocio y ponemos agentes a trabajar en procesos reales.",
-      "Sin informes que se quedan en un cajón: cada etapa termina en una decisión clara o en algo funcionando.",
+      "Ayudamos a la dirección a decidir dónde invertir, a simplificar lo que hoy frena a la empresa y a poner la inteligencia artificial a trabajar en la operación.",
+      "Ciclos cortos, alcance cerrado y un resultado concreto en cada etapa.",
     ],
     note: "20+ años de experiencia enterprise · Ciclos de 4 semanas · Alcance cerrado",
-    ctaPrimary: "Agendar una conversación",
+    stats: [
+      { value: "20+", label: "años liderando tecnología en marcas globales" },
+      { value: "4", label: "semanas por ciclo, con un resultado tangible" },
+      { value: "6.500", label: "tiendas operando sobre una sola plataforma" },
+    ],
+    ctaPrimary: "Solicitar una conversación",
     ctaSecondary: "Cómo trabajamos",
   },
 
@@ -29,66 +34,80 @@ export const home = {
 
   problem: {
     eyebrow: "El punto de partida",
-    title: "Más sistemas, más proveedores, más IA. No siempre más valor.",
+    title: "Más inversión en tecnología no siempre significa más resultados.",
     paragraphs: [
-      "Las empresas han acumulado sistemas, integraciones, proveedores y, ahora, herramientas de IA. Cada decisión tenía sentido por separado.",
-      "El resultado suele ser una tecnología cara de mantener, difícil de cambiar y pilotos de IA que nunca llegan a la operación.",
-      "Exciclo ordena ese punto de partida y lo convierte en un plan que se puede ejecutar.",
+      "Con los años, las empresas suman plataformas, proveedores y, ahora, iniciativas de IA. Cada decisión tenía sentido por separado.",
+      "El resultado suele ser un gasto tecnológico difícil de justificar, una operación que tarda en adaptarse y pilotos de IA que nunca llegan a generar retorno.",
+      "Exciclo pone orden en ese punto de partida y lo convierte en un plan de inversión que la dirección puede ejecutar.",
     ],
     cards: [
       {
-        title: "Sin un mapa claro",
-        body: "Nadie tiene una visión completa de la arquitectura, los costes y dónde invertir primero.",
+        title: "Decisiones sin visibilidad",
+        body: "No hay una visión completa de qué tiene la empresa, cuánto cuesta y dónde conviene invertir primero.",
         color: "#1AA0AB",
       },
       {
-        title: "Tecnología que frena",
-        body: "Sistemas legados, integraciones frágiles y datos dispersos que hacen lento cada cambio.",
+        title: "Tecnología que frena al negocio",
+        body: "Plataformas antiguas y procesos manuales que encarecen la operación y retrasan cada nueva iniciativa.",
         color: "#58BD8C",
       },
       {
-        title: "IA sin camino a producción",
-        body: "Pilotos prometedores sin caso de negocio, sin datos preparados y sin reglas para operar con seguridad.",
+        title: "IA sin retorno",
+        body: "Pilotos prometedores que no llegan a la operación porque les falta un caso de negocio claro y un plan para escalar con seguridad.",
         color: "#FBBD0C",
       },
     ],
-    closing: "No empezamos por la herramienta. Empezamos por el problema.",
+    closing: "No empezamos por la herramienta. Empezamos por el problema de negocio.",
+  },
+
+  // Banda fotográfica entre el problema y los servicios.
+  strategyBand: {
+    image: "/img/estrategia.jpg",
+    alt: "Equipo directivo priorizando iniciativas en una sesión de trabajo",
+    caption:
+      "Primero se decide qué merece inversión. Después se ejecuta, un ciclo cada vez.",
   },
 
   pillars: {
     eyebrow: "Servicios",
-    title: "Tres líneas de servicio. Un mismo criterio de arquitectura.",
+    title: "Tres formas de generar valor. Un mismo criterio.",
     outcomeLabel: "Resultado",
     items: [
       {
         index: "01",
         color: "#1AA0AB",
         title: "Technology & AI Assessment",
-        subtitle: "Diagnóstico, oportunidades, arquitectura y roadmap",
-        body: "Evaluamos su tecnología, sus procesos y sus datos para saber dónde se pierde valor, qué conviene modernizar y dónde la IA puede producir un resultado medible.",
+        subtitle: "Saber dónde invertir y en qué orden",
+        body: "Revisamos su tecnología, sus procesos y su información para identificar dónde se pierde dinero, qué conviene renovar y dónde la IA puede producir un retorno medible.",
         outcome:
-          "Un mapa de valor, una arquitectura objetivo y un roadmap priorizado para decidir con datos.",
+          "Un plan de inversión priorizado, con el impacto esperado de cada iniciativa.",
         routeKey: "assessment" as const,
+        image: "/img/servicio-assessment.jpg",
+        imageAlt: "Panel con indicadores de negocio en un portátil",
       },
       {
         index: "02",
         color: "#58BD8C",
         title: "Modernization & Integration",
-        subtitle: "Modernización, integraciones, cloud, datos y automatización",
-        body: "Modernizamos plataformas e integraciones, movemos a cloud lo que tiene sentido mover, ordenamos los datos y automatizamos el trabajo que hoy pasa de mano en mano.",
+        subtitle: "Una operación más ágil y más eficiente",
+        body: "Renovamos las plataformas que frenan al negocio, conectamos las áreas que hoy trabajan aisladas y automatizamos las tareas repetitivas, sin detener la operación.",
         outcome:
-          "Una tecnología más simple, más barata de operar y preparada para crecer y para la IA.",
+          "Menor coste operativo y una empresa preparada para crecer y para aprovechar la IA.",
         routeKey: "modernization" as const,
+        image: "/img/servicio-modernizacion.jpg",
+        imageAlt: "Profesional revisando la infraestructura tecnológica de la empresa",
       },
       {
         index: "03",
         color: "#FBBD0C",
         title: "AI & Agentic Solutions",
-        subtitle: "Procesos, agentes, RAG, integraciones, guardrails y despliegue",
-        body: "Identificamos los procesos donde un agente aporta valor, lo diseñamos, lo conectamos a sus sistemas y a su conocimiento interno, y lo desplegamos con reglas y supervisión humana.",
+        subtitle: "La IA trabajando en procesos reales",
+        body: "Elegimos los procesos donde la IA ahorra más tiempo y dinero, la ponemos a trabajar con la información de su empresa y la desplegamos con control y supervisión de su equipo.",
         outcome:
-          "Agentes de IA trabajando en producción, con métricas claras. No pilotos aislados.",
+          "Asistentes de IA en la operación diaria, con resultados medibles. No pilotos aislados.",
         routeKey: "aiValue" as const,
+        image: "/img/servicio-ia.jpg",
+        imageAlt: "Representación abstracta de la inteligencia artificial",
       },
     ],
     linkLabel: "Ver el servicio",
@@ -97,7 +116,7 @@ export const home = {
 
   differentiator: {
     title: "Experiencia enterprise. Sin la maquinaria de una gran consultora.",
-    lead: "Durante más de 20 años hemos diseñado arquitecturas y liderado transformaciones tecnológicas para marcas y organizaciones globales. Exciclo pone esa experiencia directamente a disposición de su empresa.",
+    lead: "Durante más de 20 años hemos liderado transformaciones tecnológicas para marcas y organizaciones globales. Exciclo pone esa experiencia directamente al servicio de su equipo directivo.",
     points: [
       "Sin equipos junior para preparar el diagnóstico.",
       "Sin meses de propuestas antes de empezar.",
@@ -118,7 +137,7 @@ export const home = {
         week: "SEMANA 1",
         title: "Entender",
         description:
-          "Analizamos el negocio, los procesos, los datos y la tecnología involucrada. Identificamos dónde existe mayor oportunidad de impacto.",
+          "Analizamos el negocio, los procesos y la tecnología involucrada. Identificamos dónde está la mayor oportunidad de impacto.",
         highlight: false,
       },
       {
@@ -127,7 +146,7 @@ export const home = {
         week: "SEMANA 2",
         title: "Priorizar",
         description:
-          "Evaluamos las opciones según impacto, inversión, viabilidad y riesgo. Diseñamos la arquitectura y acordamos qué merece ser construido.",
+          "Comparamos las opciones por impacto, inversión y riesgo. Acordamos con la dirección qué merece ejecutarse.",
         highlight: false,
       },
       {
@@ -136,7 +155,7 @@ export const home = {
         week: "SEMANAS 3 Y 4",
         title: "Resolver",
         description:
-          "Construimos e implementamos: una integración, una modernización o un agente. Su equipo lo prueba, recibe capacitación y empieza a utilizarlo.",
+          "Implementamos la solución acordada. Su equipo la prueba, recibe capacitación y empieza a utilizarla en el día a día.",
         highlight: false,
       },
       {
@@ -170,7 +189,7 @@ export const home = {
 
   deliverable: {
     lead: "No entregamos recomendaciones para que otro las implemente.",
-    emphasis: "Diseñamos la arquitectura y la dejamos funcionando.",
+    emphasis: "Diseñamos la solución y la dejamos funcionando.",
   },
 
   // Sin precio publicado: la sección explica por dónde se empieza y cómo se
@@ -182,18 +201,18 @@ export const home = {
     entrySubtitle: "Technology & AI Assessment",
     includesLabel: "Incluye",
     includes: [
-      "Diagnóstico de tecnología, procesos y datos",
-      "Mapa de oportunidades de modernización e IA",
-      "Arquitectura objetivo",
-      "Casos de uso de IA y agentes priorizados",
-      "Roadmap con la inversión de cada iniciativa",
+      "Diagnóstico de tecnología, procesos e información",
+      "Mapa de oportunidades de ahorro, mejora e IA",
+      "Visión de cómo debería evolucionar su tecnología",
+      "Iniciativas de IA priorizadas por retorno",
+      "Plan de inversión con el coste y el impacto de cada iniciativa",
       "Recomendación del primer ciclo de ejecución",
     ],
     note: "Alcance y propuesta cerrados antes de empezar. Sin horas facturables ni presupuestos abiertos.",
-    cta: "Agendar conversación",
+    cta: "Solicitar conversación",
     asideTitle: "Si ya sabe qué necesita",
     asideBody:
-      "No hace falta empezar por el Assessment. Si el problema ya está claro, entramos directamente con un ciclo de Modernization o de AI & Agentic Solutions.",
+      "No hace falta empezar por el Assessment. Si el problema ya está claro, empezamos directamente con un ciclo de modernización o de inteligencia artificial.",
     continuousEyebrow: "Después del primer ciclo",
     continuousTitle: "Exciclo Continuo",
     continuousBody:
@@ -214,7 +233,7 @@ export const home = {
 
   cases: {
     eyebrow: "Casos",
-    title: "De complejidad tecnológica a plataforma empresarial.",
+    title: "De la complejidad a resultados a escala.",
     lead: "Proyectos entregados a escala real, con la complejidad comercial y operacional que tiene un negocio grande.",
     cta: "Ver los casos",
   },
@@ -228,7 +247,7 @@ export const home = {
       "han acumulado sistemas, integraciones y proveedores",
       "necesitan modernizar sin detener la operación",
       "quieren llevar la IA más allá de los pilotos",
-      "tienen procesos donde un agente de IA puede ahorrar horas cada semana",
+      "tienen procesos donde la IA puede ahorrar horas de trabajo cada semana",
       "necesitan demostrar retorno de sus inversiones",
       "quieren avanzar sin iniciar una transformación de años",
     ],
@@ -237,12 +256,20 @@ export const home = {
     cta: "Cuéntenos el problema",
   },
 
+  // Banda fotográfica antes de "Quién está detrás".
+  resultsBand: {
+    image: "/img/resultados.jpg",
+    alt: "Dos directivos celebrando un resultado en una reunión",
+    caption:
+      "Cada ciclo termina en una decisión tomada o en algo funcionando. Nunca en un informe archivado.",
+  },
+
   about: {
     eyebrow: "Quién está detrás",
     title: "Experiencia construida a escala enterprise.",
     paragraphs: [
       "Soy Cristian Aguirre Montes, arquitecto de soluciones y líder de ingeniería con más de 20 años trabajando con organizaciones y marcas globales.",
-      "He diseñado arquitecturas y liderado equipos en Europa, Latinoamérica y otros mercados, desde la creación de centros tecnológicos hasta plataformas digitales utilizadas por miles de tiendas. Hoy aplico ese criterio a la IA y a los agentes.",
+      "He liderado equipos y transformaciones en Europa, Latinoamérica y otros mercados, desde la creación de centros tecnológicos hasta plataformas digitales utilizadas por miles de tiendas. Hoy aplico ese criterio a la inteligencia artificial.",
       "En Exciclo llevo esa experiencia directamente a empresas de la región. Sin capas innecesarias. Sin equipos intercambiables. Directamente con la experiencia que necesita el problema.",
     ],
     imageAlt: "Cristian Aguirre Montes, fundador de Exciclo",

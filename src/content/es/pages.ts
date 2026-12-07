@@ -16,7 +16,7 @@ export const pages = {
       paragraphs: [
         "Diagnosticar, modernizar y poner la IA a trabajar. Puede empezar por cualquiera de las tres, pero todas parten de lo mismo: entender el problema del negocio antes de elegir la tecnología.",
       ],
-      ctaPrimary: "Agendar una conversación",
+      ctaPrimary: "Solicitar una conversación",
       ctaSecondary: "Cómo trabajamos",
     },
     pillars: {
@@ -377,49 +377,278 @@ export const pages = {
         "Operaciones de gran escala: miles de referencias, miles de puntos de venta, sin parar.",
     },
     meta: {
-      title: "Casos · Tecnología entregada a escala empresarial",
+      title: "Casos · Proyectos de Exciclo y trayectoria del fundador",
       description:
-        "Proyectos de arquitectura, comercio digital y transformación tecnológica entregados para marcas y organizaciones globales, con la complejidad comercial y operacional de un negocio grande.",
+        "Prototipos y pruebas de concepto de IA de Exciclo, y veinte años de proyectos del fundador para Comex — PPG, Luxottica, Kering, Unit4 e iVcardo: arquitectura, comercio digital, agentes de IA y equipos de ingeniería.",
     },
     hero: {
       eyebrow: "Casos",
       titleLead: "Tecnología entregada",
       titleAccent: "a escala empresarial.",
       paragraphs: [
-        "Estos son proyectos en los que he trabajado durante los últimos veinte años, en roles de arquitectura, liderazgo técnico y transformación. La escala importa: lo que se aprende sosteniendo una operación grande es exactamente lo que evita errores caros en una mediana.",
+        "Separamos dos cosas que conviene no mezclar: lo que Exciclo ha construido desde 2025 y los proyectos que su fundador lideró antes, como empleado o consultor de otras empresas. Cada caso indica la organización, las fechas y el rol que se tuvo.",
+        "La escala importa: lo que se aprende sosteniendo una operación grande es exactamente lo que evita errores caros en una mediana.",
       ],
-      ctaPrimary: "Agendar una conversación",
+      ctaPrimary: "Solicitar una conversación",
     },
     readMore: "Ver el caso",
     scaleLabel: "La escala",
+    roleLabel: "Rol",
+    kindLabels: {
+      exciclo: "Proyecto de Exciclo",
+      prior: "Trayectoria del fundador",
+    },
+    groups: {
+      exciclo: {
+        title: "Proyectos de Exciclo",
+        lead: "Prototipos, pruebas de concepto y producto propio desarrollados por Exciclo desde 2025. Indicamos el estado real de cada uno.",
+      },
+      prior: {
+        title: "Trayectoria del fundador",
+        lead: "Proyectos liderados por Cristian Aguirre Montes antes de Exciclo, dentro de otras organizaciones. No son contratos de Exciclo; son la experiencia que Exciclo aplica hoy.",
+      },
+    },
     items: [
+      // ── Proyectos de Exciclo
+      {
+        slug: "agentsforce" as const,
+        kind: "exciclo" as const,
+        status: "Prueba de concepto con cliente",
+        client: "AgentsForce · producto propio",
+        org: "Exciclo",
+        period: "2025 – hoy",
+        role: "Arquitectura y desarrollo",
+        title: "Agentes de IA operados por el negocio, en su propia infraestructura.",
+        summary:
+          "Una consola para que los equipos de negocio pongan a trabajar agentes de IA sin depender de una plataforma de terceros: los datos y la ejecución se quedan en la infraestructura del cliente. La prueba de concepto está en marcha con un cliente real, atendiendo por WhatsApp Business.",
+        scale: [
+          { value: "1", label: "cliente real en piloto" },
+          { value: "WhatsApp", label: "canal de atención" },
+          { value: "Propia", label: "infraestructura del cliente" },
+        ],
+        tech: ["Claude API", "MCP", "Python", "FastAPI", "Supabase", "Twilio"],
+        hasPage: false,
+      },
+      {
+        slug: "asistente-rag" as const,
+        kind: "exciclo" as const,
+        status: "Prototipo",
+        client: "Asistente sobre contenido corporativo",
+        org: "Exciclo",
+        period: "2025 – hoy",
+        role: "Arquitectura y desarrollo",
+        title: "Respuestas con fuente sobre los documentos de la empresa.",
+        summary:
+          "Un asistente que lee el contenido de SharePoint y responde citando el documento del que sale cada respuesta. Cubre todo el recorrido: ingesta, embeddings, recuperación vectorial y respuesta con referencias que el usuario puede verificar.",
+        scale: [
+          { value: "SharePoint", label: "fuente de contenido" },
+          { value: "RAG", label: "arquitectura" },
+          { value: "Citadas", label: "respuestas con su fuente" },
+        ],
+        tech: ["Claude API", "Embeddings", "Recuperación vectorial", "Python"],
+        hasPage: false,
+      },
+      {
+        slug: "promociones" as const,
+        kind: "exciclo" as const,
+        status: "Prueba de concepto",
+        client: "Cliente de comercio digital",
+        org: "Exciclo",
+        period: "2025",
+        role: "Arquitecto de solución",
+        title: "Promociones aplicadas en tiempo real, sin paso manual.",
+        summary:
+          "Una tienda headless en Shopify que evalúa el carrito y el contexto del cliente contra un motor de reglas externo (Talon.One) y aplica la promoción que corresponde en el momento, vía API.",
+        scale: [
+          { value: "Tiempo real", label: "evaluación de reglas" },
+          { value: "Headless", label: "tienda" },
+          { value: "0", label: "pasos manuales" },
+        ],
+        tech: ["Shopify", "Talon.One", "Next.js", "APIs"],
+        hasPage: false,
+      },
+      {
+        slug: "agentos" as const,
+        kind: "exciclo" as const,
+        status: "En diseño · código abierto",
+        client: "AgentOS · producto propio",
+        org: "Exciclo",
+        period: "2025 – hoy",
+        role: "Arquitectura",
+        title: "Una plataforma abierta para orquestar agentes en la empresa.",
+        summary:
+          "Plataforma de orquestación de agentes de código abierto, organizada por capacidades. Cada decisión de arquitectura está documentada y justificada antes de construirla.",
+        scale: [
+          { value: "14", label: "decisiones de arquitectura (ADR)" },
+          { value: "Abierto", label: "código" },
+        ],
+        tech: ["Python", "FastAPI", "Multiagente", "MCP"],
+        hasPage: false,
+      },
+
+      // ── Trayectoria del fundador
       {
         slug: "comex" as const,
+        kind: "prior" as const,
         client: "Comex — PPG",
+        org: "Valtech",
+        period: "2023 – 2026",
+        role: "Arquitecto de soluciones",
         title: "Modernizar el comercio a escala empresarial.",
         summary:
-          "Una operación de gran escala necesitaba evolucionar su plataforma digital manteniendo la complejidad comercial y operacional del negocio.",
+          "La primera plataforma MACH construida al 100 % en Latinoamérica. Tras el discovery con el negocio, la recomendación fue commercetools y precios por eventos en lugar de procesos por lotes. MVP en seis meses y Team of the Year global de Valtech en 2025.",
         scale: [
           { value: "8M+", label: "precios gestionados" },
           { value: "6.500", label: "tiendas" },
-          { value: "MACH", label: "arquitectura" },
-          { value: "México", label: "mercado" },
+          { value: "6 meses", label: "hasta el MVP" },
+          { value: "2025", label: "Team of the Year, Valtech" },
         ],
-        tech: ["Arquitectura", "Commerce", "Cloud", "Integración", "Delivery"],
+        tech: ["commercetools", "AWS", "Event-driven", "GraphQL", "MACH"],
         hasPage: true,
       },
       {
-        slug: "retail-global" as const,
-        client: "Retail global de moda y óptica",
-        title: "Un centro tecnológico al servicio de marcas globales.",
+        slug: "agente-despliegues" as const,
+        kind: "prior" as const,
+        client: "Cliente enterprise global",
+        org: "Valtech",
+        period: "2023 – 2026",
+        role: "Diseño y puesta en producción",
+        title: "Un agente de IA que prepara cada paso a producción.",
         summary:
-          "Dirección de un centro tecnológico en Málaga que daba servicio a marcas de alcance mundial, con equipos distribuidos y operación continua.",
+          "Un agente en AWS Bedrock que apoya los despliegues a producción: revisa la versión, gestiona la promoción entre entornos y redacta el resumen de go/no-go. Ninguna acción en producción ocurre sin aprobación humana.",
         scale: [
-          { value: "5", label: "continentes" },
-          { value: "20+", label: "años de trayectoria" },
-          { value: "2025", label: "Team of the Year, Valtech" },
+          { value: "Bedrock", label: "en producción" },
+          { value: "Go/no-go", label: "resumen por versión" },
+          { value: "Humana", label: "aprobación antes de cada release" },
         ],
-        tech: ["Ray-Ban", "Versace", "Persol", "Sunglass Hut", "Kering"],
+        tech: ["AWS Bedrock", "Serverless", "CI/CD", "Human-in-the-loop"],
+        hasPage: false,
+      },
+      {
+        slug: "adopcion-ia" as const,
+        kind: "prior" as const,
+        client: "Cliente enterprise global",
+        org: "Valtech",
+        period: "2023 – 2026",
+        role: "Creador y líder del programa",
+        title: "De la curiosidad a la adopción de IA en los equipos.",
+        summary:
+          "El primer AI Day de Valtech en un gran cliente global, seguido de mentoría a ingenieros y arquitectos sobre IA generativa y agentes de código, y de pautas para usarla con seguridad: manejo de datos, revisión del código generado y flujos de aprobación.",
+        scale: [
+          { value: "1.º", label: "AI Day de Valtech en el cliente" },
+          { value: "5", label: "países con mentoría" },
+          { value: "Pautas", label: "de uso seguro de IA" },
+        ],
+        tech: ["IA generativa", "Agentes de código", "Gobierno de IA", "Mentoría"],
+        hasPage: false,
+      },
+      {
+        slug: "ivcardo" as const,
+        kind: "prior" as const,
+        client: "iVcardo · movilidad",
+        org: "iVcardo",
+        period: "2022 – 2023",
+        role: "Engineering Manager y líder técnico",
+        title: "De plataforma frágil a producto adquirido en un año.",
+        summary:
+          "Una plataforma de movilidad fragmentada y poco fiable pasó a estar lista para una adquisición, que se cerró con éxito. Reorganización de un equipo heredado de 30 ingenieros, nuevos procesos ágiles y estándares de arquitectura, con planificación, estimación y presupuesto a cargo.",
+        scale: [
+          { value: "1 año", label: "hasta estar lista para venta" },
+          { value: "30", label: "ingenieros" },
+          { value: "20M", label: "viajes al mes" },
+          { value: "5", label: "continentes" },
+        ],
+        tech: ["C#", ".NET", "Azure", "Microservicios", "Integración GDS"],
+        hasPage: false,
+      },
+      {
+        slug: "unit4" as const,
+        kind: "prior" as const,
+        client: "Unit4 · software empresarial",
+        org: "Unit4",
+        period: "2020 – 2022",
+        role: "Arquitecto sénior y líder de equipo",
+        title: "Una comunidad global de clientes sobre Azure.",
+        summary:
+          "Responsable de la plataforma de comunidad global de la compañía y de su arquitectura cloud-native en Azure. Integración con Salesforce y ServiceNow que redujo el coste operativo del servicio al cliente. Ciclo completo: arquitectura, desarrollo, DevOps y Scrum.",
+        scale: [
+          { value: "20.000+", label: "usuarios" },
+          { value: "Azure", label: "arquitectura cloud-native" },
+          { value: "2", label: "integraciones clave (Salesforce, ServiceNow)" },
+        ],
+        tech: ["AKS", "API Management", "Service Bus", "Salesforce", "ServiceNow"],
+        hasPage: false,
+      },
+      {
+        slug: "centros-entrega" as const,
+        kind: "prior" as const,
+        client: "Ray-Ban, Versace, Persol, Sunglass Hut, Kering",
+        org: "Neticon",
+        period: "2015 – 2020",
+        role: "Head of Digital & Technology Centre",
+        title: "Dos centros tecnológicos al servicio de marcas globales.",
+        summary:
+          "Cofundación y dirección de dos centros de entrega, en Málaga y en Mauricio, que daban servicio continuo a marcas de moda y óptica de alcance mundial con equipos distribuidos.",
+        scale: [
+          { value: "2", label: "centros de entrega" },
+          { value: "12", label: "ingenieros en España" },
+          { value: "10", label: "ingenieros en Mauricio" },
+          { value: "5", label: "marcas globales" },
+        ],
+        tech: [".NET Core", "AWS", "Magento", "Pimcore", "Vue Storefront"],
+        hasPage: false,
+      },
+      {
+        slug: "kering" as const,
+        kind: "prior" as const,
+        client: "Kering",
+        org: "Neticon",
+        period: "2015 – 2020",
+        role: "Arquitecto",
+        title: "Los datos de producto de un grupo de lujo, en un solo flujo.",
+        summary:
+          "Arquitectura de la capa de integración de datos de producto de Kering en AWS: servicios .NET Core que alimentan el comercio en Magento con la información de catálogo de las marcas.",
+        scale: [
+          { value: "AWS", label: "plataforma" },
+          { value: "Magento", label: "comercio" },
+        ],
+        tech: [".NET Core", "AWS", "Magento", "Integración"],
+        hasPage: false,
+      },
+      {
+        slug: "mailicon" as const,
+        kind: "prior" as const,
+        client: "Mailicon",
+        org: "Neticon",
+        period: "2015 – 2020",
+        role: "Diseño y arquitectura",
+        title: "Comunicación omnicanal personalizada, a escala y con RGPD.",
+        summary:
+          "Plataforma de engagement omnicanal que envía más de cien millones de correos personalizados al año, cumpliendo el RGPD. Twilio la publicó como caso de estudio.",
+        scale: [
+          { value: "100M+", label: "correos al año" },
+          { value: "RGPD", label: "cumplimiento" },
+          { value: "Twilio", label: "caso de estudio" },
+        ],
+        tech: ["SendGrid", "Twilio", ".NET", "AWS"],
+        hasPage: false,
+      },
+      {
+        slug: "rayban" as const,
+        kind: "prior" as const,
+        client: "Luxottica · Ray-Ban",
+        org: "Neticon, consultor para Luxottica",
+        period: "2011 – 2020",
+        role: "Arquitecto técnico",
+        title: "El producto personalizado, conectado con la fábrica.",
+        summary:
+          "Arquitectura y desarrollo del PIM a medida, integrado con los datos de fábrica en SAP, que sostiene la personalización de producto de Ray-Ban. Contribuyó a que el canal digital pasara a ser el principal canal de venta de la marca.",
+        scale: [
+          { value: "SAP", label: "datos de fábrica integrados" },
+          { value: "PIM", label: "desarrollado a medida" },
+          { value: "9 años", label: "de relación" },
+        ],
+        tech: ["C#", ".NET", "PIM", "SAP", "Configurador de producto"],
         hasPage: false,
       },
     ],
@@ -433,39 +662,45 @@ export const pages = {
     meta: {
       title: "Comex — PPG · De complejidad tecnológica a plataforma empresarial",
       description:
-        "Arquitectura, modelo de integración y plataforma tecnológica para soportar una operación de comercio de gran escala en México: 8M+ precios y 6.500 tiendas sobre arquitectura MACH.",
+        "La primera plataforma MACH construida al 100 % en Latinoamérica: commercetools, precios por eventos, 8M+ precios y 6.500 tiendas, con MVP en seis meses. Experiencia del fundador de Exciclo como arquitecto de soluciones en Valtech.",
     },
     eyebrow: "Caso · Comex — PPG",
     title: "De complejidad tecnológica a plataforma empresarial.",
     sections: [
       {
-        label: "El desafío",
-        body: "Una operación de gran escala necesitaba evolucionar su plataforma digital manteniendo la complejidad comercial y operacional del negocio: miles de puntos de venta, estructuras de precio extensas y procesos que no podían detenerse durante la transición.",
+        label: "El contexto",
+        body: "Comex, la marca de pinturas de PPG en México, necesitaba evolucionar su comercio digital sin detener una operación de 6.500 tiendas, más de ocho millones de precios y unas 8.000 combinaciones de color. La transición no podía interrumpir la venta.",
       },
       {
-        label: "La intervención",
-        body: "Diseñamos la arquitectura, el modelo de integración y la plataforma tecnológica necesarios para soportar la operación a escala, sobre principios MACH: servicios desacoplados, APIs como contrato y despliegue independiente por dominio.",
+        label: "El rol",
+        body: "Arquitecto de soluciones del proyecto, dentro de Valtech (2023 – 2026). Lideré el discovery con los responsables de negocio, escribí el diseño de alto nivel, participé en la construcción del backend y revisé código.",
+      },
+      {
+        label: "Las decisiones",
+        body: "Recomendamos commercetools como núcleo de comercio y un modelo de precios por eventos en lugar de cargas por lotes, para que un cambio de precio llegue a las 6.500 tiendas sin esperar a la siguiente carga. El backend corre en AWS (Fargate y serverless) con GraphQL / Apollo como capa de APIs, siguiendo principios MACH: servicios desacoplados, APIs como contrato y despliegue independiente por dominio.",
       },
       {
         label: "El resultado",
-        body: "Una plataforma preparada para soportar la evolución digital del negocio y nuevas capacidades comerciales, sin rehacer la operación existente para conseguirlo.",
+        body: "La primera plataforma MACH construida al 100 % en Latinoamérica, con MVP en seis meses. El equipo recibió el reconocimiento Team of the Year global de Valtech en 2025.",
       },
     ],
     scaleLabel: "La escala",
     scale: [
       { value: "8M+", label: "precios gestionados" },
       { value: "6.500", label: "tiendas" },
-      { value: "MACH", label: "arquitectura" },
-      { value: "México", label: "mercado" },
+      { value: "8.000", label: "combinaciones de color" },
+      { value: "6 meses", label: "hasta el MVP" },
     ],
-    techLabel: "Disciplinas",
-    tech: ["Arquitectura", "Commerce", "Cloud", "Integración", "Delivery"],
+    techLabel: "Tecnología",
+    tech: ["commercetools", "AWS Fargate", "Serverless", "Event-driven", "GraphQL · Apollo", "MACH"],
     closing: {
       title: "Su operación no necesita este tamaño para necesitar este criterio.",
       body: "Las decisiones que sostienen una plataforma de 6.500 tiendas son las mismas que evitan que una operación mediana se quede atascada dentro de tres años.",
-      cta: "Agendar una conversación",
+      cta: "Solicitar una conversación",
     },
     backLabel: "Todos los casos",
+    provenance:
+      "Trayectoria del fundador · Valtech · 2023 – 2026 · Arquitecto de soluciones. Proyecto realizado antes de Exciclo; no es un contrato de Exciclo.",
   },
 
   // ──────────────────────────────────────────────────────────────── Colombia
@@ -510,6 +745,7 @@ export const pages = {
 
   // ─────────────────────────────────────────────────────────── Sobre Exciclo
   about: {
+    founderTitle: "Fundador y arquitecto principal",
     meta: {
       title: "Sobre Exciclo · Experiencia construida a escala enterprise",
       description:
@@ -523,7 +759,7 @@ export const pages = {
         "Soy Cristian Aguirre Montes, arquitecto y líder de transformación tecnológica con más de 20 años trabajando con organizaciones y marcas globales.",
         "He liderado equipos, arquitecturas y transformaciones en Europa, Latinoamérica y otros mercados, desde la creación de centros tecnológicos hasta plataformas digitales utilizadas por miles de tiendas.",
       ],
-      ctaPrimary: "Agendar una conversación",
+      ctaPrimary: "Solicitar una conversación",
       ctaSecondary: "Ver los casos",
     },
     imageAlt: "Cristian Aguirre Montes, fundador de Exciclo",

@@ -29,7 +29,10 @@ export default function SiteHeader({
   ];
 
   return (
-    <header className="flex h-20 items-center justify-between border-b border-border px-6 sm:h-24 sm:px-10 lg:px-[120px]">
+    // Fijo arriba en todas las páginas: el CTA y la navegación quedan siempre
+    // a mano. El fondo es casi opaco con desenfoque para que el contenido que
+    // pasa por debajo no compita con el menú.
+    <header className="sticky top-0 z-30 flex h-20 items-center justify-between border-b border-border bg-surface/90 px-6 backdrop-blur-md sm:h-24 sm:px-10 lg:px-[120px]">
       <Logo href={href("home", locale)} />
       <NavMenu
         items={items}

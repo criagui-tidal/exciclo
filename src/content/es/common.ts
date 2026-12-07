@@ -20,7 +20,7 @@ export const common = {
       { key: "about" as const, label: "Sobre Exciclo" },
     ],
     cycleLabel: "Cómo trabajamos",
-    cta: "Agendar conversación",
+    cta: "Solicitar conversación",
     switchTo: "English",
     switchLabel: "Ver el sitio en inglés",
   },
@@ -28,6 +28,33 @@ export const common = {
   contact: {
     whatsapp: "Escribir por WhatsApp",
     email: "Enviar un correo",
+    or: "O si lo prefiere, directamente:",
+  },
+
+  // Formulario de contacto (HubSpot). Los `name` de cada campo son las
+  // propiedades estándar de contacto de HubSpot y no se traducen.
+  form: {
+    title: "Cuéntenos el problema",
+    fields: {
+      firstname: "Nombre",
+      lastname: "Apellido",
+      email: "Correo corporativo",
+      company: "Empresa",
+      jobtitle: "Cargo",
+      message: "¿Qué le gustaría resolver?",
+    },
+    messagePlaceholder:
+      "Por ejemplo: queremos saber dónde aplicar IA en la operación, o renovar una plataforma que nos frena.",
+    consent:
+      "Acepto que Exciclo trate mis datos para responder a esta solicitud, conforme a la Ley 1581 de 2012.",
+    submit: "Enviar solicitud",
+    sending: "Enviando…",
+    successTitle: "Gracias. Hemos recibido su solicitud.",
+    successBody:
+      "Le responderemos en menos de un día hábil para agendar la conversación.",
+    error:
+      "No pudimos enviar el formulario. Inténtelo de nuevo o escríbanos por WhatsApp o correo.",
+    required: "Obligatorio",
   },
 
   footer: {

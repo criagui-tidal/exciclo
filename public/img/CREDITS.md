@@ -26,3 +26,17 @@ blanco: ver el comentario en `src/components/molecules/StatementBand.tsx`.
 | `band-ia.jpg`        | Anne Nygård       | https://unsplash.com/photos/H8rKjwyj1Og  |
 
 `mifoto.jpg` y `exciclo-logo.png` son propias y no salen de aquí.
+
+## Home: banner principal, servicios y bandas con pie (`HeroSection`, `PillarCard`, `MediaBand`)
+
+Descargadas de images.unsplash.com. Autor pendiente de confirmar en la página
+de cada foto antes de publicar.
+
+| Fichero                      | Origen                                                    |
+| ---------------------------- | --------------------------------------------------------- |
+| `hero-ciudad.jpg`            | https://images.unsplash.com/photo-1486406146926-c627a92ad1ab |
+| `servicio-assessment.jpg`    | https://images.unsplash.com/photo-1460925895917-afdab827c52f |
+| `servicio-modernizacion.jpg` | https://images.unsplash.com/photo-1573164713988-8665fc963095 |
+| `servicio-ia.jpg`            | https://images.unsplash.com/photo-1677442136019-21780ecad995 |
+| `estrategia.jpg`             | https://images.unsplash.com/photo-1552664730-d307ca884978  |
+| `resultados.jpg`             | https://images.unsplash.com/photo-1600880292203-757bb62b4baf |
